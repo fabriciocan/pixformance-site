@@ -349,6 +349,7 @@ import PixformanceLogo from '@/components/PixformanceLogo.astro';
       });
 
       if (response.ok) {
+        if (window.pixTrackLead) window.pixTrackLead(payload);
         window.location.href = `/ressourcen-download-danke?doc=${encodeURIComponent(docKey)}`;
       } else {
         throw new Error('Submission failed');

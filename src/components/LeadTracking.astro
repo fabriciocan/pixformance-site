@@ -1,0 +1,124 @@
+---
+// Evento único de lead para o Google (GA4 + Google Ads via GTM server-side).
+//
+// Cada formulário chama window.pixTrackLead(payload) SÓ depois que o webhook
+// respondeu ok. Empurra no dataLayer:
+//   { event: 'generate_lead', lead_id, lead_type, form_name, form_source,
+//     page_language, user_data? }
+//
+// - lead_id reaproveita o meta_event_id do formulário (o mesmo ID vai pro n8n/Zoho),
+//   e serve de transaction_id na conversão do Ads (deduplica reenvio).
+// - lead_type: 'download' para brochura/relatório/recursos, 'anfrage' para o resto
+//   (contato, teste, consultoria).
+// - user_data só existe com consentimento de marketing, já em SHA-256 no formato
+//   que o Google pede (e-mail minúsculo, sem pontos no gmail; telefone E.164).
+//   Nunca vai dado em texto pro dataLayer.
+//
+// O meta_user_data_ready (Meta) continua como está; este evento não depende dele.
+---
+<script is:inline data-cfasync="false">
+  (function () {
+    function sha256(str) {
+      var data = new TextEncoder().encode(str);
+      return crypto.subtle.digest('SHA-256', data).then(function (buf) {
+        return Array.from(new Uint8Array(buf))
+          .map(function (b) { return b.toString(16).padStart(2, '0'); })
+          .join('');
+      });
+    }
+
+    function normEmail(v) {
+      var e = String(v || '').trim().toLowerCase();
+      var at = e.lastIndexOf('@');
+      if (at < 1) return '';
+      var local = e.slice(0, at);
+      var domain = e.slice(at + 1);
+      if (domain === 'gmail.com' || domain === 'googlemail.com') local = local.replace(/\./g, '');
+      return local + '@' + domain;
+    }
+
+    function normPhone(v) {
+      var p = String(v || '').trim().replace(/[^\d+]/g, '');
+      if (!p) return '';
+      if (p.indexOf('00') === 0) p = '+' + p.slice(2);
+      if (p.charAt(0) !== '+') p = '+49' + p.replace(/^0/, '');
+      return /^\+\d{8,15}$/.test(p) ? p : '';
+    }
+
+    function normName(v) {
+      return String(v || '').trim().toLowerCase();
+    }
+
+    function splitName(full) {
+      var parts = String(full || '').trim().split(/\s+/).filter(Boolean);
+      if (!parts.length) return { first: '', last: '' };
+      if (parts.length === 1) return { first: parts[0], last: '' };
+      return { first: parts[0], last: parts.slice(1).join(' ') };
+    }
+
+    function hasMarketingConsent() {
+      try {
+        var c = JSON.parse(localStorage.getItem('pix_consent') || 'null');
+        return !!(c && c.marketing);
+      } catch (e) { return false; }
+    }
+
+    window.pixTrackLead = function (p) {
+      try {
+        p = p || {};
+        window.dataLayer = window.dataLayer || [];
+
+        var formName = String(p.form_name || '');
+        var formSource = String(p.form_source || '');
+        var leadType = /download|brosch|brochure|report|ressourcen|whitepaper/i.test(formName + ' ' + formSource)
+          ? 'download'
+          : 'anfrage';
+
+        var ev = {
+          event: 'generate_lead',
+          lead_id: p.meta_event_id || (Date.now() + '_' + Math.floor(Math.random() * 1e12)),
+          lead_type: leadType,
+          form_name: formName,
+          form_source: formSource,
+          page_language: p.language || document.documentElement.lang || '',
+          user_data: undefined
+        };
+
+        if (!hasMarketingConsent() || !window.crypto || !crypto.subtle) {
+          window.dataLayer.push(ev);
+          return;
+        }
+
+        var first = p.first_name, last = p.last_name;
+        if (!first && !last && p.name) {
+          var s = splitName(p.name);
+          first = s.first; last = s.last;
+        }
+        var email = normEmail(p.email);
+        var phone = normPhone(p.phone);
+        first = normName(first);
+        last = normName(last);
+
+        Promise.all([
+          email ? sha256(email) : '',
+          phone ? sha256(phone) : '',
+          first ? sha256(first) : '',
+          last ? sha256(last) : ''
+        ]).then(function (h) {
+          var ud = {};
+          if (h[0]) ud.sha256_email_address = h[0];
+          if (h[1]) ud.sha256_phone_number = h[1];
+          if (h[2] || h[3]) {
+            ud.address = {};
+            if (h[2]) ud.address.sha256_first_name = h[2];
+            if (h[3]) ud.address.sha256_last_name = h[3];
+          }
+          if (Object.keys(ud).length) ev.user_data = ud;
+          window.dataLayer.push(ev);
+        }, function () {
+          window.dataLayer.push(ev);
+        });
+      } catch (e) {}
+    };
+  })();
+</script>

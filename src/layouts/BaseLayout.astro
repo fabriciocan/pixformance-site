@@ -4,6 +4,7 @@ import '@/styles/global.css';
 import '@/styles/blog.css';
 import ChatWidget from '@/components/ChatWidget.astro';
 import CookieBanner from '@/components/CookieBanner.astro';
+import LeadTracking from '@/components/LeadTracking.astro';
 import SitePopup from '@/components/SitePopup.astro';
 import StickyBar from '@/components/StickyBar.astro';
 import WhatsAppButton from '@/components/WhatsAppButton.astro';
@@ -152,6 +153,7 @@ const websiteSchema = {
     'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
     })(window,document,'script','dataLayer','GTM-55PTFL9');</script>
     <!-- End Google Tag Manager -->
+    <LeadTracking />
 
 
 <script is:inline>
