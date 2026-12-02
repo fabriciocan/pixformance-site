@@ -20,6 +20,6 @@ Allow: /
 User-agent: anthropic-ai
 Allow: /
 
-Sitemap: https://www.pixformance.com/sitemap.xml
+Sitemap: https://www.pixformance.com/sitemap-index.xml
 Sitemap: https://www.pixformance.com/llms-sitemap.xml
 Sitemap: https://www.pixformance.com/blog/sitemap.xml

@@ -5,9 +5,23 @@ import react from '@astrojs/react';
 import sitemap from '@astrojs/sitemap';
 import tailwindcss from '@tailwindcss/vite';
 import { fileURLToPath } from 'url';
+import fs from 'fs';
 import path from 'path';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
+
+// O sitemap é montado no fim do build, com as páginas estáticas já em dist/client.
+// Lê o HTML de cada uma e diz se ela pede noindex. Sem arquivo (página SSR), false.
+const CLIENT_DIR = path.resolve(__dirname, 'dist/client');
+function temNoindex(page) {
+  try {
+    const arquivo = path.join(CLIENT_DIR, decodeURIComponent(new URL(page).pathname), 'index.html');
+    const html = fs.readFileSync(arquivo, 'utf8');
+    return /<meta[^>]+name=["']robots["'][^>]+content=["'][^"']*noindex/i.test(html);
+  } catch {
+    return false;
+  }
+}
 
 // https://astro.build/config
 export default defineConfig({
@@ -28,6 +42,17 @@ export default defineConfig({
     react(),
     sitemap({
       filter: (page) =>
+        // Página com noindex no HTML gerado nunca entra (pegou /bgm, /brandstore,
+        // /it/prova-gratuita e a LP do report, que escapavam da lista abaixo).
+        !temNoindex(page) &&
+        // /v1/ e /tests/ estão no Disallow do robots; o blog tem sitemap próprio
+        // (/blog/sitemap.xml, gerado pelo back-end com os posts).
+        !page.includes('/v1/') &&
+        !page.includes('/tests/') &&
+        !/\/blog(\/|$)/.test(new URL(page).pathname) &&
+        !page.includes('/404') &&
+        !page.includes('-bestaetigung') &&
+        !page.includes('/lp-therapie-effizienz-report-2026') &&
         !page.includes('/datenschutz') &&
         !page.includes('/v1/impressum') &&
         !page.includes('/agb') &&

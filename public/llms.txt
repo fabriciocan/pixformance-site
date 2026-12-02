@@ -67,15 +67,31 @@ Sauerlandklinik Hachen, Niederrhein-Klinik, AUVA Unfallkrankenhaus Klagenfurt, M
 
 ## Wichtige Seiten
 
-- [Homepage](https://pixformance.com)
-- [Konzept & Technologie](https://pixformance.com/konzept)
-- [Lösung Physiotherapie](https://pixformance.com/physiotherapie)
-- [Lösung Klinik](https://pixformance.com/klinik)
-- [Lösung Fitness](https://pixformance.com/fitness)
-- [Lösung BGM](https://pixformance.com/firmen-fitness)
-- [Erfolgsgeschichten](https://pixformance.com/erfolgsgeschichten)
-- [FAQ](https://pixformance.com/faq)
-- [Unternehmens-Faktenblatt](https://pixformance.com/fakten)
-- [Über uns](https://pixformance.com/ueber-uns)
-- [Jetzt testen](https://pixformance.com/testen)
-- [Karriere](https://pixformance.com/karriere)
+- [Homepage](https://www.pixformance.com/)
+- [Konzept & Technologie](https://www.pixformance.com/konzept/)
+- [Lösung Physiotherapie](https://www.pixformance.com/physiotherapie/)
+- [Lösung Klinik](https://www.pixformance.com/klinik/)
+- [Lösung Fitness](https://www.pixformance.com/fitness/)
+- [Lösung BGM](https://www.pixformance.com/firmen-fitness/)
+- [Erfolgsgeschichten](https://www.pixformance.com/erfolgsgeschichten/)
+- [Studienergebnisse](https://www.pixformance.com/studienergebnisse/)
+- [FAQ](https://www.pixformance.com/faq/)
+- [Unternehmens-Faktenblatt](https://www.pixformance.com/fakten/)
+- [Presse](https://www.pixformance.com/presse/)
+- [Über uns](https://www.pixformance.com/ueber-uns/)
+- [Jetzt testen](https://www.pixformance.com/testen/)
+- [Karriere](https://www.pixformance.com/karriere/)
+- [Impressum](https://www.pixformance.com/impressum/)
+
+## English
+
+- [Homepage (EN)](https://www.pixformance.com/en/)
+- [Facts (EN)](https://www.pixformance.com/en/facts/)
+- [Physical therapy (EN)](https://www.pixformance.com/en/physical-therapy/)
+- [Clinics (EN)](https://www.pixformance.com/en/clinic/)
+- [Success stories (EN)](https://www.pixformance.com/en/success-stories/)
+
+## Fachartikel
+
+- [Pixformance Blog](https://www.pixformance.com/blog): Artikel zu Physiotherapie, Rehabilitation und Praxisführung. Index für Sprachmodelle: https://www.pixformance.com/blog/llms.txt
+- [thera-blog.com](https://thera-blog.com/): Blog über Praxisführung und digitale Bewegungstherapie, herausgegeben von der Pixformance Sports GmbH. Index: https://thera-blog.com/llms.txt
