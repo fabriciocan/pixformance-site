@@ -898,6 +898,7 @@ const vergleich = [
       });
 
       if (response.ok) {
+        if (window.pixTrackLead) window.pixTrackLead(payload);
         // Confirmação apenas — o download vai pelo link de e-mail (/lp-360-konzept-danke).
         window.location.href = '/lp-360-konzept-bestaetigung';
       } else {

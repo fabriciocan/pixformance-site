@@ -201,6 +201,7 @@ const { variant = 'default' } = Astro.props;
         })
           .then(function (response) {
             if (response.ok) {
+              if (window.pixTrackLead) window.pixTrackLead(payload);
               showMessage(messageDiv, 'success', 'Thank you for your request! We will get back to you shortly.');
               form.reset();
               setTimeout(function () { messageDiv.classList.add('hidden'); }, 5000);

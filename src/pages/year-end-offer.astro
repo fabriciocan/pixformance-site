@@ -285,7 +285,7 @@ const field = 'w-full min-w-0 px-4 py-3 text-[15px] rounded-lg border-0 bg-white
           meta_ln: hashed[3],
         }),
       });
-      if (r && r.ok) { showThanks(form); return; }
+      if (r && r.ok) { if (window.pixTrackLead) window.pixTrackLead({ form_name: FORM_NAME, form_source: 'landing-page', email: fd.get('email') || '', phone: fd.get('phone') || '', first_name: name.first, last_name: name.last, meta_event_id: META_EVENT_ID, language: 'de' }); showThanks(form); return; }
       throw new Error('status ' + (r && r.status));
     } catch (e) {
       errEl.textContent = 'Es ist ein Fehler aufgetreten. Bitte versuchen Sie es erneut.';

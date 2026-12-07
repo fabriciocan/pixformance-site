@@ -631,6 +631,7 @@ const clientLogos = [
       });
 
       if (response.ok) {
+        if (window.pixTrackLead) window.pixTrackLead(payload);
         window.location.href = '/lp-physio-danke';
       } else {
         throw new Error('Submission failed');

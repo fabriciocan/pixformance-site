@@ -4,6 +4,7 @@ import '@/styles/global.css';
 import '@/styles/blog.css';
 import ChatWidget from '@/components/ChatWidget.astro';
 import CookieBanner from '@/components/CookieBanner.astro';
+import LeadTracking from '@/components/LeadTracking.astro';
 
 interface Props {
   title?: string;
@@ -142,6 +143,7 @@ const websiteSchema = {
     'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
     })(window,document,'script','dataLayer','GTM-55PTFL9');</script>
     <!-- End Google Tag Manager -->
+    <LeadTracking />
   </head>
   <body>
     <!-- Google Tag Manager (noscript) -->

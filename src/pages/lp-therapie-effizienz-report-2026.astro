@@ -689,6 +689,7 @@ const clientLogos = [
       });
 
       if (response.ok) {
+        if (window.pixTrackLead) window.pixTrackLead(payload);
         window.location.href = '/lp-therapie-effizienz-report-2026-bestaetigung';
       } else {
         throw new Error('Submission failed');
