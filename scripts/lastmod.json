@@ -1,0 +1,798 @@
+{
+ "public/llms.txt": [
+  "49c2d96691f9",
+  "2026-12-02T11:37:07-03:00"
+ ],
+ "public/newsletter/station-2026.html": [
+  "9b67c0257b18",
+  "2026-10-05T11:18:15-03:00"
+ ],
+ "public/newsletter/year-end-offer-2026-1-print.html": [
+  "f46000118494",
+  "2026-10-19T12:42:44-03:00"
+ ],
+ "public/newsletter/year-end-offer-2026-1.html": [
+  "38ddbb12f737",
+  "2026-10-20T09:57:17+00:00"
+ ],
+ "public/newsletter/year-end-offer-2026-2.html": [
+  "2705ff4da7b9",
+  "2026-10-05T11:18:15-03:00"
+ ],
+ "public/newsletter/year-end-offer-2026-3.html": [
+  "3ace3c7b091f",
+  "2026-10-05T11:18:15-03:00"
+ ],
+ "src/pages/404.astro": [
+  "bff64783afdf",
+  "2026-10-13T14:39:23-03:00"
+ ],
+ "src/pages/agb.astro": [
+  "7b0edb2ab90f",
+  "2026-03-04T15:35:19+00:00"
+ ],
+ "src/pages/bewegung-bei-krebs-kranken-kindern.astro": [
+  "c5364b1eb176",
+  "2026-07-08T15:08:12+00:00"
+ ],
+ "src/pages/bgm.astro": [
+  "b9f990824281",
+  "2026-02-15T20:58:30-03:00"
+ ],
+ "src/pages/blog/[slug].astro": [
+  "df12f4a4556f",
+  "2026-10-29T08:16:06-03:00"
+ ],
+ "src/pages/blog/en/[slug].astro": [
+  "1667d40ab555",
+  "2026-10-29T08:16:06-03:00"
+ ],
+ "src/pages/blog/en/category/[slug].astro": [
+  "5d199d11bb53",
+  "2026-10-29T08:16:06-03:00"
+ ],
+ "src/pages/blog/en/index.astro": [
+  "e3a3cde6e5d8",
+  "2026-10-29T08:16:06-03:00"
+ ],
+ "src/pages/blog/index.astro": [
+  "2ab94124849e",
+  "2026-10-29T08:16:06-03:00"
+ ],
+ "src/pages/blog/rubrik/[slug].astro": [
+  "b66da7e25630",
+  "2026-10-29T08:16:06-03:00"
+ ],
+ "src/pages/brandstore/index.astro": [
+  "aae6e2644db4",
+  "2026-06-24T10:31:23+01:00"
+ ],
+ "src/pages/calculator.astro": [
+  "4713be600d74",
+  "2026-07-27T15:25:03+00:00"
+ ],
+ "src/pages/datenschutz.astro": [
+  "b940e08d7fc3",
+  "2026-10-13T14:39:23-03:00"
+ ],
+ "src/pages/digitale-reha-leitfaden-klinikentscheider.astro": [
+  "c4b27d257d1f",
+  "2026-07-14T15:08:24+00:00"
+ ],
+ "src/pages/en/about-us/index.astro": [
+  "e8bd5ec22c7b",
+  "2026-07-27T10:55:46+00:00"
+ ],
+ "src/pages/en/apply-for-trial/index.astro": [
+  "1f0e8951161a",
+  "2026-09-30T10:18:01-03:00"
+ ],
+ "src/pages/en/blog-articles/index.astro": [
+  "20974e90df8d",
+  "2026-03-30T09:56:19+00:00"
+ ],
+ "src/pages/en/clinic/index.astro": [
+  "aef5706ef3b7",
+  "2026-07-27T10:55:46+00:00"
+ ],
+ "src/pages/en/contact/index.astro": [
+  "c7f733506e23",
+  "2026-08-04T10:43:09+00:00"
+ ],
+ "src/pages/en/corporate-fitness/index.astro": [
+  "907b694fafb1",
+  "2026-07-09T14:06:36+00:00"
+ ],
+ "src/pages/en/facts/index.astro": [
+  "39ea85ec2e90",
+  "2026-07-15T14:33:18+00:00"
+ ],
+ "src/pages/en/faq-training-with-pixformance-station/index.astro": [
+  "bb5be16d41d8",
+  "2026-07-09T14:06:36+00:00"
+ ],
+ "src/pages/en/fitness/index.astro": [
+  "d1ac20f2d590",
+  "2026-07-09T14:06:36+00:00"
+ ],
+ "src/pages/en/functional-training-and-fitness-news/index.astro": [
+  "9828e734dd88",
+  "2026-06-24T14:19:52+00:00"
+ ],
+ "src/pages/en/index.astro": [
+  "fab03f517783",
+  "2026-07-27T10:55:46+00:00"
+ ],
+ "src/pages/en/jobs/index.astro": [
+  "ee5b33b29fc2",
+  "2026-03-30T09:56:19+00:00"
+ ],
+ "src/pages/en/physical-therapy/index.astro": [
+  "b0c20b3a79fd",
+  "2026-07-09T14:06:36+00:00"
+ ],
+ "src/pages/en/press/index.astro": [
+  "bdfcbd97af3f",
+  "2026-07-27T14:57:42+00:00"
+ ],
+ "src/pages/en/products-2/index.astro": [
+  "dbc9387f9efe",
+  "2026-07-09T14:06:36+00:00"
+ ],
+ "src/pages/en/success-stories/axel-richter/index.astro": [
+  "cf5615dc518e",
+  "2026-06-24T10:31:23+01:00"
+ ],
+ "src/pages/en/success-stories/carina-dworak/index.astro": [
+  "7c1ab09ddcc5",
+  "2026-06-24T10:31:23+01:00"
+ ],
+ "src/pages/en/success-stories/christoph-oratsch/index.astro": [
+  "71a5e9ba2679",
+  "2026-06-24T10:31:23+01:00"
+ ],
+ "src/pages/en/success-stories/christoph-schneider/index.astro": [
+  "199819de6c97",
+  "2026-06-24T10:31:23+01:00"
+ ],
+ "src/pages/en/success-stories/gabriele-buchstein/index.astro": [
+  "6d0d3b853038",
+  "2026-07-09T14:06:36+00:00"
+ ],
+ "src/pages/en/success-stories/gunter-hoelig/index.astro": [
+  "34d35e698c44",
+  "2026-06-24T10:31:23+01:00"
+ ],
+ "src/pages/en/success-stories/heike-schaible/index.astro": [
+  "60a8723b6caa",
+  "2026-06-24T10:31:23+01:00"
+ ],
+ "src/pages/en/success-stories/helga-senioren/index.astro": [
+  "6843977623d6",
+  "2026-06-24T10:31:23+01:00"
+ ],
+ "src/pages/en/success-stories/index.astro": [
+  "11c47c8e5da4",
+  "2026-07-09T14:06:36+00:00"
+ ],
+ "src/pages/en/success-stories/kim-essink/index.astro": [
+  "29855a694151",
+  "2026-06-24T10:31:23+01:00"
+ ],
+ "src/pages/en/success-stories/swetlana-zimmermann/index.astro": [
+  "bb1c29fa2e56",
+  "2026-06-24T10:31:23+01:00"
+ ],
+ "src/pages/en/success-stories/volker-sutor/index.astro": [
+  "020832a98a2d",
+  "2026-06-24T10:31:23+01:00"
+ ],
+ "src/pages/erfolgsgeschichten.astro": [
+  "75ea28574ec0",
+  "2026-09-22T11:50:33-03:00"
+ ],
+ "src/pages/erfolgsgeschichten/andreas-held.astro": [
+  "d7dcc367e9ae",
+  "2026-06-24T10:31:23+01:00"
+ ],
+ "src/pages/erfolgsgeschichten/axel-richter.astro": [
+  "ca037295509f",
+  "2026-06-24T10:31:23+01:00"
+ ],
+ "src/pages/erfolgsgeschichten/carina-dworak.astro": [
+  "05ad0f55c7dc",
+  "2026-06-24T10:31:23+01:00"
+ ],
+ "src/pages/erfolgsgeschichten/christoph-oratsch.astro": [
+  "5735502cc5ac",
+  "2026-06-24T10:31:23+01:00"
+ ],
+ "src/pages/erfolgsgeschichten/christoph-schneider.astro": [
+  "f40b27a232fa",
+  "2026-06-24T10:31:23+01:00"
+ ],
+ "src/pages/erfolgsgeschichten/dieter-geier.astro": [
+  "7c28f7e55035",
+  "2026-06-24T10:31:23+01:00"
+ ],
+ "src/pages/erfolgsgeschichten/esther-kocsis.astro": [
+  "4c0a87cb15b0",
+  "2026-09-22T11:50:33-03:00"
+ ],
+ "src/pages/erfolgsgeschichten/gabriele-buchstein.astro": [
+  "3808d1816ba4",
+  "2026-07-09T14:12:35+00:00"
+ ],
+ "src/pages/erfolgsgeschichten/gunter-hoelig.astro": [
+  "3fe4b5c0cf3d",
+  "2026-06-24T10:31:23+01:00"
+ ],
+ "src/pages/erfolgsgeschichten/hannah-loipl.astro": [
+  "bd592add38a6",
+  "2026-06-24T10:31:23+01:00"
+ ],
+ "src/pages/erfolgsgeschichten/heike-schaible.astro": [
+  "d07d557350d8",
+  "2026-06-24T10:31:23+01:00"
+ ],
+ "src/pages/erfolgsgeschichten/helga-senioren.astro": [
+  "8298296d2f84",
+  "2026-06-24T10:31:23+01:00"
+ ],
+ "src/pages/erfolgsgeschichten/ilona-hildebrandt.astro": [
+  "8675282d4235",
+  "2026-06-25T11:24:08+01:00"
+ ],
+ "src/pages/erfolgsgeschichten/kim-essink.astro": [
+  "718866a50f9f",
+  "2026-06-24T10:31:23+01:00"
+ ],
+ "src/pages/erfolgsgeschichten/patrick-mordiconi.astro": [
+  "c161b273f55e",
+  "2026-07-16T16:35:50+00:00"
+ ],
+ "src/pages/erfolgsgeschichten/swetlana-zimmermann.astro": [
+  "e9b9d25af2b4",
+  "2026-06-24T10:31:23+01:00"
+ ],
+ "src/pages/erfolgsgeschichten/volker-sutor.astro": [
+  "6a31e1e5c75d",
+  "2026-06-24T10:31:23+01:00"
+ ],
+ "src/pages/fakten.astro": [
+  "2e1eeb61ab09",
+  "2026-07-15T14:33:18+00:00"
+ ],
+ "src/pages/faq.astro": [
+  "73c28d351fb5",
+  "2026-07-09T14:12:35+00:00"
+ ],
+ "src/pages/firmen-fitness.astro": [
+  "81f00a777088",
+  "2026-06-25T11:24:08+01:00"
+ ],
+ "src/pages/fitness.astro": [
+  "7d1cf7283ad0",
+  "2026-07-09T14:12:35+00:00"
+ ],
+ "src/pages/fr/a-propos/index.astro": [
+  "60d128b577a9",
+  "2026-07-27T15:04:08+00:00"
+ ],
+ "src/pages/fr/clinique/index.astro": [
+  "902af97a70a3",
+  "2026-07-27T15:04:08+00:00"
+ ],
+ "src/pages/fr/concept/index.astro": [
+  "9f7f2006a3fc",
+  "2026-07-27T15:04:08+00:00"
+ ],
+ "src/pages/fr/contact/index.astro": [
+  "04eff579aaf9",
+  "2026-08-04T10:43:09+00:00"
+ ],
+ "src/pages/fr/emplois/index.astro": [
+  "63f7f69c2cfd",
+  "2026-06-24T10:31:23+01:00"
+ ],
+ "src/pages/fr/essai-gratuit/index.astro": [
+  "427ae2512e36",
+  "2026-08-04T10:43:09+00:00"
+ ],
+ "src/pages/fr/faq/index.astro": [
+  "4c70664c8b6b",
+  "2026-07-27T15:04:08+00:00"
+ ],
+ "src/pages/fr/fitness-entreprise/index.astro": [
+  "5167ba48d8c4",
+  "2026-07-27T15:04:08+00:00"
+ ],
+ "src/pages/fr/fitness/index.astro": [
+  "5da938126ef4",
+  "2026-07-27T15:04:08+00:00"
+ ],
+ "src/pages/fr/index.astro": [
+  "34e201d34f74",
+  "2026-07-27T15:04:08+00:00"
+ ],
+ "src/pages/fr/physiotherapie/index.astro": [
+  "1389d4bb0772",
+  "2026-07-27T15:04:08+00:00"
+ ],
+ "src/pages/fr/presse/index.astro": [
+  "7f366ec15ec7",
+  "2026-07-09T14:06:36+00:00"
+ ],
+ "src/pages/fr/temoignages/index.astro": [
+  "d3ce002fdc80",
+  "2026-07-27T15:04:08+00:00"
+ ],
+ "src/pages/impressum.astro": [
+  "3ac7af248fd6",
+  "2026-10-26T09:19:50-03:00"
+ ],
+ "src/pages/index.astro": [
+  "605756e89698",
+  "2026-09-30T10:18:01-03:00"
+ ],
+ "src/pages/it/articoli-blog/index.astro": [
+  "e57b269e06da",
+  "2026-04-22T13:20:13+00:00"
+ ],
+ "src/pages/it/chi-siamo/index.astro": [
+  "fc89a3e0874a",
+  "2026-07-27T15:04:08+00:00"
+ ],
+ "src/pages/it/clinica/index.astro": [
+  "4b4db008bafd",
+  "2026-07-27T15:04:08+00:00"
+ ],
+ "src/pages/it/contatto/index.astro": [
+  "f893cf5436bd",
+  "2026-08-04T15:08:12+00:00"
+ ],
+ "src/pages/it/faq/index.astro": [
+  "561646442b0f",
+  "2026-07-09T14:06:36+00:00"
+ ],
+ "src/pages/it/fisioterapia/index.astro": [
+  "26d2fab4c178",
+  "2026-07-27T15:04:08+00:00"
+ ],
+ "src/pages/it/fitness-aziendale/index.astro": [
+  "fd5cc351a090",
+  "2026-07-27T15:04:08+00:00"
+ ],
+ "src/pages/it/fitness/index.astro": [
+  "90ea922b8ffa",
+  "2026-07-27T15:04:08+00:00"
+ ],
+ "src/pages/it/index.astro": [
+  "19af5da30ab9",
+  "2026-07-27T15:04:08+00:00"
+ ],
+ "src/pages/it/lavori/index.astro": [
+  "ffd24367d19b",
+  "2026-04-22T13:20:13+00:00"
+ ],
+ "src/pages/it/notizie/index.astro": [
+  "90f0b8690afd",
+  "2026-06-24T14:19:52+00:00"
+ ],
+ "src/pages/it/prodotti/index.astro": [
+  "1d1aa3806206",
+  "2026-07-27T15:04:08+00:00"
+ ],
+ "src/pages/it/prova-gratuita/index.astro": [
+  "608a9e6ba664",
+  "2026-09-30T10:18:01-03:00"
+ ],
+ "src/pages/it/stampa/index.astro": [
+  "95a71c91a033",
+  "2026-07-09T14:06:36+00:00"
+ ],
+ "src/pages/it/storie-di-successo/axel-richter/index.astro": [
+  "7055bd18684f",
+  "2026-07-27T15:04:08+00:00"
+ ],
+ "src/pages/it/storie-di-successo/carina-dworak/index.astro": [
+  "b7585131253e",
+  "2026-07-27T15:04:08+00:00"
+ ],
+ "src/pages/it/storie-di-successo/christoph-oratsch/index.astro": [
+  "8edbd4315c92",
+  "2026-07-27T15:04:08+00:00"
+ ],
+ "src/pages/it/storie-di-successo/christoph-schneider/index.astro": [
+  "00404597625f",
+  "2026-07-27T15:04:08+00:00"
+ ],
+ "src/pages/it/storie-di-successo/gabriele-buchstein/index.astro": [
+  "d4a9c7306a5a",
+  "2026-07-27T15:04:08+00:00"
+ ],
+ "src/pages/it/storie-di-successo/gunter-hoelig/index.astro": [
+  "87a9dd1a8ffd",
+  "2026-07-27T15:04:08+00:00"
+ ],
+ "src/pages/it/storie-di-successo/heike-schaible/index.astro": [
+  "e27f240e67c4",
+  "2026-07-27T15:04:08+00:00"
+ ],
+ "src/pages/it/storie-di-successo/helga-senioren/index.astro": [
+  "6f3a8fac1a82",
+  "2026-07-27T15:04:08+00:00"
+ ],
+ "src/pages/it/storie-di-successo/index.astro": [
+  "f180f8fc4d7d",
+  "2026-07-27T15:04:08+00:00"
+ ],
+ "src/pages/it/storie-di-successo/kim-essink/index.astro": [
+  "6983ec30395f",
+  "2026-07-27T15:04:08+00:00"
+ ],
+ "src/pages/it/storie-di-successo/swetlana-zimmermann/index.astro": [
+  "13970eb03f07",
+  "2026-07-27T15:04:08+00:00"
+ ],
+ "src/pages/it/storie-di-successo/volker-sutor/index.astro": [
+  "27ab992ffc61",
+  "2026-07-27T15:04:08+00:00"
+ ],
+ "src/pages/jp/index.astro": [
+  "db66e9f3240e",
+  "2026-03-15T23:24:54-03:00"
+ ],
+ "src/pages/karriere.astro": [
+  "03f3d5cf60e0",
+  "2026-06-24T10:31:23+01:00"
+ ],
+ "src/pages/klinik-video.astro": [
+  "d6464305c794",
+  "2026-07-08T14:56:24+00:00"
+ ],
+ "src/pages/klinik.astro": [
+  "81d5de9486d9",
+  "2026-07-27T10:55:46+00:00"
+ ],
+ "src/pages/kontakt.astro": [
+  "5e690dec6f90",
+  "2026-10-13T13:03:08-03:00"
+ ],
+ "src/pages/konzept.astro": [
+  "6c84678615dd",
+  "2026-07-09T14:12:35+00:00"
+ ],
+ "src/pages/lp-360-konzept-bestaetigung.astro": [
+  "58e93dd22e37",
+  "2026-08-04T15:22:26+00:00"
+ ],
+ "src/pages/lp-360-konzept-danke.astro": [
+  "f704af9b98ae",
+  "2026-08-04T16:10:06+00:00"
+ ],
+ "src/pages/lp-360-konzept.astro": [
+  "a6abf95f5359",
+  "2026-09-30T10:18:01-03:00"
+ ],
+ "src/pages/lp-header-motion.astro": [
+  "83bf64bf032d",
+  "2026-11-10T10:15:37-03:00"
+ ],
+ "src/pages/lp-physio-danke.astro": [
+  "802f605c2d6c",
+  "2026-03-30T09:56:19+00:00"
+ ],
+ "src/pages/lp-physio-digitalisierung-danke.astro": [
+  "d85b661f74c0",
+  "2026-03-30T09:56:19+00:00"
+ ],
+ "src/pages/lp-physio-digitalisierung.astro": [
+  "015e4e6f2e50",
+  "2026-09-30T10:18:01-03:00"
+ ],
+ "src/pages/lp-physio.astro": [
+  "0ecc152bd708",
+  "2026-09-30T10:18:01-03:00"
+ ],
+ "src/pages/lp-therapie-effizienz-report-2026-bestaetigung.astro": [
+  "5c37fcf03752",
+  "2026-07-28T11:00:19+00:00"
+ ],
+ "src/pages/lp-therapie-effizienz-report-2026-danke.astro": [
+  "f611fea629ff",
+  "2026-07-27T14:48:35+00:00"
+ ],
+ "src/pages/lp-therapie-effizienz-report-2026.astro": [
+  "9898e521dd97",
+  "2026-09-30T10:18:01-03:00"
+ ],
+ "src/pages/lp-v2.astro": [
+  "3f341a98d8c0",
+  "2026-11-16T08:23:42-03:00"
+ ],
+ "src/pages/lp.astro": [
+  "968d77f527ee",
+  "2026-11-18T07:20:54-03:00"
+ ],
+ "src/pages/news.astro": [
+  "25f945e3a19f",
+  "2026-06-24T14:19:52+00:00"
+ ],
+ "src/pages/nl/bedrijfsfitness/index.astro": [
+  "f14da53d0cb9",
+  "2026-07-27T15:04:08+00:00"
+ ],
+ "src/pages/nl/concept/index.astro": [
+  "e4e383838692",
+  "2026-07-27T15:04:08+00:00"
+ ],
+ "src/pages/nl/contact/index.astro": [
+  "5b96dee5850f",
+  "2026-08-04T15:08:12+00:00"
+ ],
+ "src/pages/nl/faq/index.astro": [
+  "01c5fd5bf11c",
+  "2026-07-27T15:04:08+00:00"
+ ],
+ "src/pages/nl/fitness/index.astro": [
+  "2ed5d32cb2db",
+  "2026-07-27T15:04:08+00:00"
+ ],
+ "src/pages/nl/fysiotherapie/index.astro": [
+  "438875ed2b3a",
+  "2026-07-27T15:04:08+00:00"
+ ],
+ "src/pages/nl/gratis-proef/index.astro": [
+  "8df43ea68440",
+  "2026-08-04T15:08:12+00:00"
+ ],
+ "src/pages/nl/index.astro": [
+  "4d5e80f5ee73",
+  "2026-07-27T15:04:08+00:00"
+ ],
+ "src/pages/nl/kliniek/index.astro": [
+  "dc79f18742c9",
+  "2026-07-27T15:04:08+00:00"
+ ],
+ "src/pages/nl/over-ons/index.astro": [
+  "970f1aa1e3c1",
+  "2026-07-27T15:04:08+00:00"
+ ],
+ "src/pages/nl/pers/index.astro": [
+  "5a51edd3eba6",
+  "2026-07-09T14:06:36+00:00"
+ ],
+ "src/pages/nl/succesverhalen/index.astro": [
+  "f1b55f10fe13",
+  "2026-07-27T15:04:08+00:00"
+ ],
+ "src/pages/nl/vacatures/index.astro": [
+  "1a0921888afa",
+  "2026-06-24T10:31:23+01:00"
+ ],
+ "src/pages/physiotherapie.astro": [
+  "3092ad97602e",
+  "2026-07-14T15:08:24+00:00"
+ ],
+ "src/pages/presse.astro": [
+  "98031d9ada1c",
+  "2026-07-09T14:12:35+00:00"
+ ],
+ "src/pages/rehabilitation-innovation-digitale-bewegungsanalyse.astro": [
+  "19236e69acb5",
+  "2026-07-08T14:56:24+00:00"
+ ],
+ "src/pages/rehaklinik-patienten-digital-aktivieren-bewegungsaktivierung.astro": [
+  "83d8c6ed1568",
+  "2026-06-25T11:24:08+01:00"
+ ],
+ "src/pages/ressourcen-download-danke.astro": [
+  "43641ef1f46c",
+  "2026-11-06T15:15:49-03:00"
+ ],
+ "src/pages/ressourcen-download.astro": [
+  "bd01513b082c",
+  "2026-11-06T15:15:49-03:00"
+ ],
+ "src/pages/studienergebnisse.astro": [
+  "9e129500ad1c",
+  "2026-07-14T15:08:24+00:00"
+ ],
+ "src/pages/termin-bestaetigt.astro": [
+  "a70ba6f95afa",
+  "2026-11-11T15:57:34-03:00"
+ ],
+ "src/pages/testen.astro": [
+  "b4088e1fb0b1",
+  "2026-08-04T10:43:09+00:00"
+ ],
+ "src/pages/tests/index.astro": [
+  "df3bfe29c6bc",
+  "2026-11-05T12:58:49-03:00"
+ ],
+ "src/pages/tests/lp-headline.astro": [
+  "54320e222a8a",
+  "2026-07-28T11:10:20+00:00"
+ ],
+ "src/pages/tests/popup.astro": [
+  "b04de0f76f47",
+  "2026-11-05T12:58:49-03:00"
+ ],
+ "src/pages/ueber-uns.astro": [
+  "fe8b04428fe9",
+  "2026-09-03T08:09:23-03:00"
+ ],
+ "src/pages/v1/agb.astro": [
+  "7b0edb2ab90f",
+  "2026-06-22T10:24:42+00:00"
+ ],
+ "src/pages/v1/bewegung-bei-krebs-kranken-kindern.astro": [
+  "8fd7b4e21722",
+  "2026-07-08T15:07:51+00:00"
+ ],
+ "src/pages/v1/bgm.astro": [
+  "b9f990824281",
+  "2026-06-22T10:24:42+00:00"
+ ],
+ "src/pages/v1/datenschutz.astro": [
+  "288b02322908",
+  "2026-06-22T10:24:42+00:00"
+ ],
+ "src/pages/v1/erfolgsgeschichten.astro": [
+  "a995189d1e7b",
+  "2026-07-27T10:55:46+00:00"
+ ],
+ "src/pages/v1/erfolgsgeschichten/andreas-held.astro": [
+  "def78f49d295",
+  "2026-06-24T10:31:23+01:00"
+ ],
+ "src/pages/v1/erfolgsgeschichten/axel-richter.astro": [
+  "53ab2d039d73",
+  "2026-06-24T10:31:23+01:00"
+ ],
+ "src/pages/v1/erfolgsgeschichten/carina-dworak.astro": [
+  "f5f2bf245ec1",
+  "2026-06-24T10:31:23+01:00"
+ ],
+ "src/pages/v1/erfolgsgeschichten/christoph-oratsch.astro": [
+  "47338c6e3a73",
+  "2026-06-24T10:31:23+01:00"
+ ],
+ "src/pages/v1/erfolgsgeschichten/christoph-schneider.astro": [
+  "516b300d1d33",
+  "2026-06-24T10:31:23+01:00"
+ ],
+ "src/pages/v1/erfolgsgeschichten/dieter-geier.astro": [
+  "14fc854d30cb",
+  "2026-06-24T10:31:23+01:00"
+ ],
+ "src/pages/v1/erfolgsgeschichten/gabriele-buchstein.astro": [
+  "56aa397d5f63",
+  "2026-07-09T14:06:36+00:00"
+ ],
+ "src/pages/v1/erfolgsgeschichten/gunter-hoelig.astro": [
+  "de3a811c7771",
+  "2026-06-24T10:31:23+01:00"
+ ],
+ "src/pages/v1/erfolgsgeschichten/hannah-loipl.astro": [
+  "c60315032eca",
+  "2026-06-24T10:31:23+01:00"
+ ],
+ "src/pages/v1/erfolgsgeschichten/heike-schaible.astro": [
+  "19620938a98f",
+  "2026-06-24T10:31:23+01:00"
+ ],
+ "src/pages/v1/erfolgsgeschichten/helga-senioren.astro": [
+  "bbddf9ec0667",
+  "2026-06-24T10:31:23+01:00"
+ ],
+ "src/pages/v1/erfolgsgeschichten/ilona-hildebrandt.astro": [
+  "95a880c3245f",
+  "2026-06-25T11:24:08+01:00"
+ ],
+ "src/pages/v1/erfolgsgeschichten/kim-essink.astro": [
+  "4f9fb4d7238d",
+  "2026-06-24T10:31:23+01:00"
+ ],
+ "src/pages/v1/erfolgsgeschichten/swetlana-zimmermann.astro": [
+  "819aa134a899",
+  "2026-06-24T10:31:23+01:00"
+ ],
+ "src/pages/v1/erfolgsgeschichten/volker-sutor.astro": [
+  "54a7b502928a",
+  "2026-06-24T10:31:23+01:00"
+ ],
+ "src/pages/v1/faq.astro": [
+  "db8a3f6bde78",
+  "2026-06-25T11:24:08+01:00"
+ ],
+ "src/pages/v1/firmen-fitness.astro": [
+  "208fecd96425",
+  "2026-06-25T11:24:08+01:00"
+ ],
+ "src/pages/v1/fitness.astro": [
+  "ffe2854758d3",
+  "2026-06-25T11:24:08+01:00"
+ ],
+ "src/pages/v1/impressum.astro": [
+  "a9705878b902",
+  "2026-06-22T10:24:42+00:00"
+ ],
+ "src/pages/v1/index.astro": [
+  "0f7a980f938f",
+  "2026-07-27T10:55:46+00:00"
+ ],
+ "src/pages/v1/karriere.astro": [
+  "95dc00b7bdec",
+  "2026-06-24T10:31:23+01:00"
+ ],
+ "src/pages/v1/klinik-video.astro": [
+  "7e92144eb82e",
+  "2026-07-08T15:07:51+00:00"
+ ],
+ "src/pages/v1/klinik.astro": [
+  "9eb65b124b0e",
+  "2026-07-27T14:48:35+00:00"
+ ],
+ "src/pages/v1/kontakt.astro": [
+  "83935b50b0e6",
+  "2026-08-04T15:08:12+00:00"
+ ],
+ "src/pages/v1/konzept.astro": [
+  "1e0e4ad3f213",
+  "2026-07-08T15:07:51+00:00"
+ ],
+ "src/pages/v1/lp-physio-danke.astro": [
+  "36719bb24158",
+  "2026-06-22T10:24:42+00:00"
+ ],
+ "src/pages/v1/lp-physio-digitalisierung-danke.astro": [
+  "a7a8a952a459",
+  "2026-06-22T10:24:42+00:00"
+ ],
+ "src/pages/v1/lp-physio-digitalisierung.astro": [
+  "f72d2b3c8160",
+  "2026-08-04T15:08:12+00:00"
+ ],
+ "src/pages/v1/lp-physio.astro": [
+  "3ceddeae7f8e",
+  "2026-08-04T15:08:12+00:00"
+ ],
+ "src/pages/v1/lp.astro": [
+  "e4a6f9a14abd",
+  "2026-08-04T15:08:12+00:00"
+ ],
+ "src/pages/v1/news.astro": [
+  "1016aeb1a97f",
+  "2026-06-24T14:19:52+00:00"
+ ],
+ "src/pages/v1/physiotherapie.astro": [
+  "e27a49d34ff8",
+  "2026-07-09T14:06:36+00:00"
+ ],
+ "src/pages/v1/rehabilitation-innovation-digitale-bewegungsanalyse.astro": [
+  "0e9d4b402d58",
+  "2026-07-08T15:07:51+00:00"
+ ],
+ "src/pages/v1/rehaklinik-patienten-digital-aktivieren-bewegungsaktivierung.astro": [
+  "aaf0bbe9fb36",
+  "2026-06-25T11:24:08+01:00"
+ ],
+ "src/pages/v1/studienergebnisse.astro": [
+  "76b1c67a4618",
+  "2026-07-08T15:07:51+00:00"
+ ],
+ "src/pages/v1/testen.astro": [
+  "6c7da27978ad",
+  "2026-08-04T15:08:12+00:00"
+ ],
+ "src/pages/v1/ueber-uns.astro": [
+  "bfa7d28e61b4",
+  "2026-07-27T10:55:46+00:00"
+ ],
+ "src/pages/year-end-offer.astro": [
+  "af7b9b236f97",
+  "2026-11-06T15:15:49-03:00"
+ ]
+}

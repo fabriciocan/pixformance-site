@@ -4,7 +4,8 @@
   "version": "0.0.1",
   "scripts": {
     "dev": "astro dev",
-    "build": "astro build && node scripts/generate-llms-full.mjs",
+    "build": "astro build && node scripts/generate-llms-full.mjs && node scripts/generate-sitemaps.mjs",
+    "lastmod": "node scripts/update-lastmod.mjs",
     "preview": "astro preview",
     "astro": "astro"
   },
