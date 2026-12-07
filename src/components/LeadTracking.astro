@@ -1,23 +1,33 @@
 ---
-// Evento único de lead para o Google (GA4 + Google Ads via GTM server-side).
+// Evento único de lead para o GTM server-side (Google, Meta, Microsoft e OpenAI).
 //
 // Cada formulário chama window.pixTrackLead(payload) SÓ depois que o webhook
 // respondeu ok. Empurra no dataLayer:
 //   { event: 'generate_lead', lead_id, lead_type, form_name, form_source,
-//     page_language, user_data? }
+//     page_language, x_mkt, user_data?, x_*? }
 //
-// - lead_id reaproveita o meta_event_id do formulário (o mesmo ID vai pro n8n/Zoho),
-//   e serve de transaction_id na conversão do Ads (deduplica reenvio).
+// - lead_id reaproveita o meta_event_id do formulário (o mesmo ID vai pro n8n/Zoho
+//   e é o event_id do Pixel da Meta e do pixel da OpenAI no navegador). Serve de
+//   transaction_id no Google Ads e de chave de deduplicação nas outras três APIs.
 // - lead_type: 'download' para brochura/relatório/recursos, 'anfrage' para o resto
 //   (contato, teste, consultoria).
-// - user_data só existe com consentimento de marketing, já em SHA-256 no formato
-//   que o Google pede (e-mail minúsculo, sem pontos no gmail; telefone E.164).
-//   Nunca vai dado em texto pro dataLayer.
+// - x_mkt: '1' com consentimento de marketing, '0' sem. O server só manda pra
+//   Meta, Microsoft e OpenAI com '1'.
+// - Só com consentimento de marketing, tudo em SHA-256, nunca dado em texto:
+//   user_data   formato do Google (e-mail minúsculo, sem pontos no gmail; telefone E.164)
+//   x_em, x_ph, x_fn, x_ln   formato Meta/OpenAI (e-mail minúsculo; telefone só
+//                            dígitos com DDI, sem '+'; nome minúsculo sem espaço e pontuação)
+//   x_em_ms     formato Microsoft (e-mail sem pontos e sem +alias no usuário)
+//   x_ph_ms     formato Microsoft (E.164 com '+', igual ao do Google)
+//   x_fbp, x_fbc, x_msclkid, x_oppref, x_obref   IDs de clique/navegador
 //
 // O meta_user_data_ready (Meta) continua como está; este evento não depende dele.
 ---
 <script is:inline data-cfasync="false">
   (function () {
+    var CLICK_KEY = 'pix_click_ids';
+    var CLICK_TTL = 90 * 24 * 3600 * 1000;
+
     function sha256(str) {
       var data = new TextEncoder().encode(str);
       return crypto.subtle.digest('SHA-256', data).then(function (buf) {
@@ -37,6 +47,21 @@
       return local + '@' + domain;
     }
 
+    // Meta e OpenAI: só trim + minúsculo.
+    function normEmailPlain(v) {
+      var e = String(v || '').trim().toLowerCase();
+      return e.lastIndexOf('@') > 0 ? e : '';
+    }
+
+    // Microsoft: tira pontos e o +alias da parte antes do @, em qualquer domínio.
+    function normEmailMs(v) {
+      var e = String(v || '').trim().toLowerCase();
+      var at = e.lastIndexOf('@');
+      if (at < 1) return '';
+      var local = e.slice(0, at).split('+')[0].replace(/\./g, '');
+      return local ? local + '@' + e.slice(at + 1) : '';
+    }
+
     function normPhone(v) {
       var p = String(v || '').trim().replace(/[^\d+]/g, '');
       if (!p) return '';
@@ -49,6 +74,12 @@
       return String(v || '').trim().toLowerCase();
     }
 
+    // Meta e OpenAI: minúsculo, sem espaço e sem pontuação ASCII (acento fica).
+    function normNameStrict(v) {
+      return String(v || '').trim().toLowerCase()
+        .replace(/[\s!-\/:-@\[-`{-~]/g, '');
+    }
+
     function splitName(full) {
       var parts = String(full || '').trim().split(/\s+/).filter(Boolean);
       if (!parts.length) return { first: '', last: '' };
@@ -56,11 +87,79 @@
       return { first: parts[0], last: parts.slice(1).join(' ') };
     }
 
+    function readConsent() {
+      try { return JSON.parse(localStorage.getItem('pix_consent') || 'null'); } catch (e) { return null; }
+    }
+
     function hasMarketingConsent() {
+      var c = readConsent();
+      return !!(c && c.marketing);
+    }
+
+    function cookie(name) {
+      var parts = document.cookie ? document.cookie.split(';') : [];
+      for (var i = 0; i < parts.length; i++) {
+        var kv = parts[i].trim();
+        var idx = kv.indexOf('=');
+        if (idx > 0 && kv.slice(0, idx) === name) {
+          try { return decodeURIComponent(kv.slice(idx + 1)); } catch (e) { return kv.slice(idx + 1); }
+        }
+      }
+      return '';
+    }
+
+    // IDs de clique da URL de chegada. Ficam na memória da página; só vão pro
+    // localStorage (90 dias) com consentimento de marketing.
+    var qs = new URLSearchParams(window.location.search);
+    var landing = {};
+    if (qs.get('msclkid')) landing.msclkid = qs.get('msclkid');
+    if (qs.get('oppref')) landing.oppref = qs.get('oppref');
+
+    function storedClicks() {
       try {
-        var c = JSON.parse(localStorage.getItem('pix_consent') || 'null');
-        return !!(c && c.marketing);
-      } catch (e) { return false; }
+        var s = JSON.parse(localStorage.getItem(CLICK_KEY) || 'null');
+        if (s && s.ts && Date.now() - s.ts < CLICK_TTL) return s;
+      } catch (e) {}
+      return {};
+    }
+
+    function persistClicks() {
+      if (!landing.msclkid && !landing.oppref) return;
+      if (!hasMarketingConsent()) return;
+      try {
+        var s = storedClicks();
+        if (landing.msclkid) s.msclkid = landing.msclkid;
+        if (landing.oppref) s.oppref = landing.oppref;
+        s.ts = Date.now();
+        localStorage.setItem(CLICK_KEY, JSON.stringify(s));
+      } catch (e) {}
+    }
+
+    persistClicks();
+    document.addEventListener('pix:consent', function (e) {
+      if (e && e.detail && e.detail.marketing) persistClicks();
+      else { try { localStorage.removeItem(CLICK_KEY); } catch (err) {} }
+    });
+
+    function clickIds(p) {
+      var s = storedClicks();
+      var ms = landing.msclkid || s.msclkid || '';
+      if (!ms) {
+        var c = cookie('_uetmsclkid');
+        if (c) ms = c.replace(/^_uet/, '');
+      }
+      var fbc = (p && p.meta_fbc) || cookie('_fbc');
+      if (!fbc && qs.get('fbclid')) {
+        var sub = window.location.hostname.indexOf('www.') === 0 ? 2 : 1;
+        fbc = 'fb.' + sub + '.' + Date.now() + '.' + qs.get('fbclid');
+      }
+      return {
+        x_fbp: (p && p.meta_fbp) || cookie('_fbp'),
+        x_fbc: fbc,
+        x_msclkid: String(ms).replace(/-/g, ''),
+        x_oppref: landing.oppref || s.oppref || '',
+        x_obref: cookie('__obref')
+      };
     }
 
     window.pixTrackLead = function (p) {
@@ -81,7 +180,12 @@
           form_name: formName,
           form_source: formSource,
           page_language: p.language || document.documentElement.lang || '',
-          user_data: undefined
+          x_mkt: '0',
+          user_data: undefined,
+          x_em: undefined, x_ph: undefined, x_fn: undefined, x_ln: undefined,
+          x_em_ms: undefined, x_ph_ms: undefined,
+          x_fbp: undefined, x_fbc: undefined, x_msclkid: undefined,
+          x_oppref: undefined, x_obref: undefined
         };
 
         if (!hasMarketingConsent() || !window.crypto || !crypto.subtle) {
@@ -89,21 +193,34 @@
           return;
         }
 
+        ev.x_mkt = '1';
+        persistClicks();
+        var ids = clickIds(p);
+        Object.keys(ids).forEach(function (k) { if (ids[k]) ev[k] = String(ids[k]); });
+
         var first = p.first_name, last = p.last_name;
         if (!first && !last && p.name) {
           var s = splitName(p.name);
           first = s.first; last = s.last;
         }
         var email = normEmail(p.email);
+        var emailPlain = normEmailPlain(p.email);
+        var emailMs = normEmailMs(p.email);
         var phone = normPhone(p.phone);
-        first = normName(first);
-        last = normName(last);
+        var phoneDigits = phone ? phone.slice(1) : '';
+        var firstG = normName(first), lastG = normName(last);
+        var firstS = normNameStrict(first), lastS = normNameStrict(last);
 
         Promise.all([
           email ? sha256(email) : '',
           phone ? sha256(phone) : '',
-          first ? sha256(first) : '',
-          last ? sha256(last) : ''
+          firstG ? sha256(firstG) : '',
+          lastG ? sha256(lastG) : '',
+          emailPlain ? sha256(emailPlain) : '',
+          phoneDigits ? sha256(phoneDigits) : '',
+          firstS ? sha256(firstS) : '',
+          lastS ? sha256(lastS) : '',
+          emailMs ? sha256(emailMs) : ''
         ]).then(function (h) {
           var ud = {};
           if (h[0]) ud.sha256_email_address = h[0];
@@ -114,6 +231,12 @@
             if (h[3]) ud.address.sha256_last_name = h[3];
           }
           if (Object.keys(ud).length) ev.user_data = ud;
+          if (h[4]) ev.x_em = h[4];
+          if (h[5]) ev.x_ph = h[5];
+          if (h[6]) ev.x_fn = h[6];
+          if (h[7]) ev.x_ln = h[7];
+          if (h[8]) ev.x_em_ms = h[8];
+          if (h[1]) ev.x_ph_ms = h[1];
           window.dataLayer.push(ev);
         }, function () {
           window.dataLayer.push(ev);
