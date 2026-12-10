@@ -175,12 +175,12 @@ export function orgSchema(locale: OrgLocale): Record<string, unknown> {
 const PRODUCT_LOCALES = {
   de: {
     description:
-      'Die Pixformance Station ist ein digitales Bewegungstherapiesystem: Eine 2D Full-HD Kamera erfasst 25 Gelenkpunkte in Echtzeit, ein virtueller Trainer zeigt die Übungen auf dem Display und gibt Korrekturfeedback. Bis zu 4 Nutzende gleichzeitig, 700+ funktionelle Übungen, vernetzt mit Online-Plattform und App. Für Physiotherapiepraxen, Rehakliniken, Fitnessstudios und Unternehmen.',
+      'Die Pixformance Station ist ein digitales Bewegungstherapiesystem: Eine 2D Full-HD Kamera erfasst 25 Gelenkpunkte in Echtzeit, ein virtueller Trainer zeigt die Übungen auf dem Display und gibt Korrekturfeedback. 800+ funktionelle Übungen, vernetzt mit Online-Plattform und App. Für Physiotherapiepraxen, Rehakliniken, Fitnessstudios und Unternehmen.',
     category: 'Digitales Bewegungstherapiesystem',
   },
   en: {
     description:
-      'The Pixformance Station is a digital movement therapy system: a 2D Full-HD camera tracks 25 joint points in real time, a virtual trainer demonstrates the exercises on screen and gives corrective feedback. Up to 4 users at once, 700+ functional exercises, connected to an online platform and app. For physiotherapy practices, rehab clinics, fitness studios and companies.',
+      'The Pixformance Station is a digital movement therapy system: a 2D Full-HD camera tracks 25 joint points in real time, a virtual trainer demonstrates the exercises on screen and gives corrective feedback. 800+ functional exercises, connected to an online platform and app. For physiotherapy practices, rehab clinics, fitness studios and companies.',
     category: 'Digital movement therapy system',
   },
 } as const;

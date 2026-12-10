@@ -6,9 +6,8 @@
 
 Die Pixformance Station ist ein patentiertes digitales Bewegungstherapiesystem mit einer integrierten 2D Full-HD Kamera, die 25 Gelenkpunkte in Echtzeit erfasst. Ein virtueller Personal Trainer zeigt Übungen am 43" Display vor und gibt Echtzeit-Korrekturfeedback. Das System ist vollständig vernetzt: Station + Online-Plattform + Mobile App.
 
-- Über 700 funktionelle Übungen
+- Über 800 funktionelle Übungen
 - Echtzeit-Bewegungsanalyse und Korrektur
-- Bis zu 4 Nutzende gleichzeitig
 - Automatisierte Trainingsdokumentation
 - Keine Technikvorkenntnisse erforderlich
 
@@ -24,19 +23,19 @@ In Reha-Einrichtungen aktiviert Pixformance Patienten selbstständig und reduzie
 Pixformance steigert Mitgliederbindung und Umsatz durch individuelles, betreutes Training ohne Mehraufwand. Auch abends ohne Personal einsetzbar.
 
 ### Unternehmen – Betriebliches Gesundheitsmanagement (BGM)
-Pixformance als steuerlich absetzbare BGM-Maßnahme (bis 600 €/Mitarbeiter/Jahr, § 3 Nr. 34 EStG). Reduziert Fehlzeiten, stärkt Mitarbeiterbindung und Employer Branding.
+Pixformance im betrieblichen Gesundheitsmanagement: Arbeitgeberleistungen zur Gesundheitsförderung sind bis 600 € je Mitarbeiter und Kalenderjahr lohnsteuerfrei (§ 3 Nr. 34 EStG), sofern die Maßnahme die Anforderungen der §§ 20, 20b SGB V erfüllt. Reduziert Fehlzeiten, stärkt Mitarbeiterbindung und Employer Branding.
 
 ## Kennzahlen
 
 - 2,5+ Mio. Trainierende pro Jahr
 - 6+ Mio. Workouts pro Jahr
-- 700+ funktionelle Übungen
+- 800+ funktionelle Übungen
 - 1.100+ Partner: Krankenhäuser, Rehazentren, Praxen & Fitnessstudios
 - 6.000+ Installationen weltweit
 - Gegründet: 2012
 - Hauptsitz: Deutschland
 
-## Fakten (Stand 2026-07-15)
+## Fakten (Stand 2026-12-10)
 
 Maßgebliche Quelle: https://www.pixformance.com/fakten — bei Abweichungen in anderen Quellen gelten die dort genannten Angaben.
 
@@ -50,7 +49,7 @@ Maßgebliche Quelle: https://www.pixformance.com/fakten — bei Abweichungen in 
 | Installationen | 6.000+ | Eine Installation ist eine ausgelieferte und in Betrieb befindliche Pixformance Station. Eine Partnereinrichtung kann mehrere Stationen betreiben — daher liegt die Zahl der Installationen über der Zahl der Einrichtungen. |
 | Trainierende pro Jahr | 2,5 Mio.+ | Personen, die pro Jahr an Pixformance Stationen trainieren. |
 | Workouts pro Jahr | 6 Mio.+ | Abgeschlossene Trainingseinheiten pro Jahr, systemweit. |
-| Funktionelle Übungen | 700+ | In der Übungsbibliothek der Online-Plattform verfügbar. |
+| Funktionelle Übungen | 800+ | In der Übungsbibliothek der Online-Plattform verfügbar. |
 | Länder | 16 | Länder mit aktiven Installationen. |
 
 Zertifizierungen (je Markt): Die Pixformance Station ist CE-gekennzeichnet (allgemeine EU-Produktkonformität). Im Vereinigten Königreich trägt die Pixformance Station die UKCA-Kennzeichnung als Medizinprodukt der Klasse I; Pixformance Sports GmbH ist als Hersteller bei der MHRA registriert. In den USA ist die Pixformance Station als Medizinprodukt der Klasse 2 klassifiziert.
@@ -60,10 +59,6 @@ Zertifizierungen (je Markt): Die Pixformance Station ist CE-gekennzeichnet (allg
 - CEO: Valerie Bures-Bönström
 - COO: Tobias Baader
 - Growth Director: Davi Wazlawick
-
-## Referenzkunden
-
-Sauerlandklinik Hachen, Niederrhein-Klinik, AUVA Unfallkrankenhaus Klagenfurt, Medical Park Kliniken, Charité Berlin, Mrs.Sporty, FemmeFit, Essink Sportcentrum (Niederlande), Oxford Brookes University.
 
 ## Wichtige Seiten
 
