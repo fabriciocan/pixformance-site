@@ -56,7 +56,7 @@ const article = {
 
   <article class="guide">
     <header class="container max-w-3xl pt-12 md:pt-16">
-      <h1 class="font-display text-3xl md:text-5xl font-bold leading-tight text-[#02308C]">{h1}</h1>
+      <h1 class="font-display text-3xl md:text-[2.75rem] font-bold leading-tight text-[#02308C]">{h1}</h1>
       <p class="mt-4 text-sm text-foreground-muted">
         Zuletzt aktualisiert: {new Date(updated + 'T12:00:00').toLocaleDateString('de-DE', { day: 'numeric', month: 'long', year: 'numeric' })}
         {reviewer && <>. Fachlich geprüft von {reviewer}</>}
@@ -103,6 +103,7 @@ const article = {
 </BaseLayout>
 
 <style>
+  .guide, .guide :global(p), .guide :global(h1), .guide :global(h2), .guide :global(li) { text-align: left; }
   .answer {
     border-left: 4px solid #6BDBD1;
     background: #f3f6fb;
