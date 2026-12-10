@@ -1,0 +1,69 @@
+---
+import GuideLayout from '@/components/guides/GuideLayout.astro';
+
+const sources = [
+  { label: 'Weltgesundheitsorganisation (WHO): Guidelines on physical activity and sedentary behaviour, 2020', url: 'https://www.who.int/publications/i/item/9789240015128' },
+  { label: 'DSSV: Eckdaten der deutschen Fitnessbranche 2026', url: 'https://www.dssv.de/wp-content/uploads/2026/03/03_18_pm_eckdaten.pdf' },
+  { label: 'WKO: Fitnesswirtschaft im DACH-Raum wächst weiter (Juli 2026)', url: 'https://www.wko.at/oe/oesterreich/fitnesswirtschaft-im-dach-raum-waechst-weiter' },
+  { label: 'Zentrale Prüfstelle Prävention (ZPP)', url: 'https://www.zentrale-pruefstelle-praevention.de/' },
+];
+---
+
+<GuideLayout
+  title="Fitnessstudio 50 plus: Training für Ältere | Pixformance"
+  description="Kraft, Gleichgewicht, Training im Sitzen: was Mitglieder ab 50 und 60 vom Studio erwarten und wie Studios das mit wenig Personal betreuen."
+  h1="Mitglieder ab 50 und 60: Was ältere Mitglieder vom Studio erwarten und wie man es anbietet"
+  updated="2026-12-09"
+  sources={sources}
+  ctaTitle="Betreutes Training für ältere Mitglieder"
+  ctaText="Testen Sie die Pixformance Station 60 Tage in Ihrem Studio und sehen Sie, wie Ihre Mitglieder sie annehmen."
+  answer={[
+    'Ältere Mitglieder trainieren vor allem für Kraft, Gleichgewicht und Selbstständigkeit im Alltag. Die WHO empfiehlt Erwachsenen ab 65 Jahren, an mindestens drei Tagen pro Woche Gleichgewicht und Kraft zu trainieren, und allen Erwachsenen Krafttraining an mindestens zwei Tagen.',
+    'Diese Mitglieder brauchen mehr Anleitung als der Durchschnitt, zugleich fehlen in vielen Studios Trainer. Ein Angebot für 50 plus funktioniert, wenn jede Übung angeleitet und korrigiert wird, auch wenn gerade kein Trainer daneben steht.',
+  ]}
+>
+  <h2>Warum werden ältere Mitglieder für Studios wichtiger?</h2>
+  <p>
+    Die deutsche Fitnessbranche hatte 2025 12,36 Millionen Mitglieder in 9.647 Anlagen (DSSV). In Österreich ist bereits gut
+    ein Viertel der Mitglieder über 50 (WKO, 2024). Für viele ältere Mitglieder ist Gesundheit das wichtigste
+    Trainingsmotiv. Sie bleiben, wenn sie Fortschritte sehen, und sie zahlen für Betreuung.
+  </p>
+
+  <h2>Was erwarten Mitglieder über 50 vom Training?</h2>
+  <ul>
+    <li><strong>Sicherheit:</strong> Übungen, die zur eigenen Verfassung passen, mit Korrektur bei falscher Ausführung.</li>
+    <li><strong>Kraft und Gleichgewicht:</strong> Treppen, Tragen, Aufstehen. Training, das sich im Alltag bemerkbar macht.</li>
+    <li><strong>Sichtbarer Fortschritt:</strong> dokumentierte Werte statt Bauchgefühl.</li>
+    <li><strong>Ansprechpartner:</strong> jemand, der den Plan anpasst, wenn Knie oder Schulter Probleme machen.</li>
+  </ul>
+
+  <h2>Wie trainieren Mitglieder, die nicht stehen können?</h2>
+  <p>
+    Krafttraining funktioniert auch im Sitzen, auf einem Stuhl oder im Rollstuhl. An der Pixformance Station lassen sich
+    Übungen für diese Positionen auswählen. Wie das in der Praxis aussieht, zeigt die Erfolgsgeschichte
+    <a href="/erfolgsgeschichten/helga-senioren/">Krafttraining für Senioren im Sitzen</a>.
+  </p>
+
+  <h2>Wie betreut ein Studio ältere Mitglieder ohne zusätzlichen Trainer?</h2>
+  <p>
+    Die Pixformance Station zeigt jede Übung über einen virtuellen Trainer, erfasst mit einer Kamera 25 Gelenkpunkte und
+    korrigiert die Ausführung in Echtzeit. Bis zu vier Mitglieder trainieren gleichzeitig, jedes mit seinem eigenen Plan.
+    Die Online-Plattform speichert jede Einheit, sodass Trainer und Mitglied den Verlauf sehen. Der Trainer stellt Pläne
+    zusammen und ist ansprechbar; die Anleitung der einzelnen Wiederholung übernimmt die Station.
+  </p>
+
+  <h2>Welche Angebote passen für 50 plus?</h2>
+  <ul>
+    <li><strong>Kleingruppe an der Station:</strong> bis vier Mitglieder, feste Zeiten am Vormittag.</li>
+    <li><strong>Präventionskurs:</strong> ein von der ZPP zertifizierter Kurs nach § 20 SGB V wird von den Krankenkassen bezuschusst. <span class="draft-mark">[Kurskonzept mit Station: ZPP-Fähigkeit vor Veröffentlichung klären]</span></li>
+    <li><strong>Einstieg mit Test:</strong> Eingangstest, Plan, Folgetest nach acht Wochen.</li>
+  </ul>
+
+  <h2>Checkliste</h2>
+  <ol>
+    <li>Zeiten festlegen, in denen ältere Mitglieder in Ruhe trainieren können.</li>
+    <li>Übungsauswahl für Stehen, Sitzen und Rollstuhl vorbereiten.</li>
+    <li>Fortschritt messen und nach acht Wochen besprechen.</li>
+    <li>Mit Hausärzten und Physiopraxen im Ort sprechen: Wer nach der Therapie weiter trainieren will, braucht eine Adresse.</li>
+  </ol>
+</GuideLayout>

@@ -1,0 +1,77 @@
+---
+// Skeleton for approval: every figure in [brackets] must be supplied and approved by
+// Pixformance before this page goes live. The only figure used is the one already
+// published on /fakten (leasing from 220 € per month, subject to external approval).
+import GuideLayout from '@/components/guides/GuideLayout.astro';
+
+const sources = [
+  { label: 'Pixformance Faktenblatt (Konditionen, Kennzahlen)', url: 'https://www.pixformance.com/fakten/' },
+  { label: 'iww Praxisführung professionell 08/2026: Branchenreport Physiotherapie 2026', url: 'https://www.iww.de/pp/perspektiven/marktforschung-branchenreport-physiotherapie-2026-selbstzahler-treiben-das-wachstum-f175132' },
+];
+---
+
+<GuideLayout
+  title="Pixformance Kosten: Kauf, Leasing, Test | Pixformance"
+  description="Was die Pixformance Station kostet: Kauf oder Leasing ab 220 € im Monat, keine Lizenzgebühren, 60 Tage Test und ein Rechenbeispiel für Praxis und Studio."
+  h1="Was kostet Pixformance? Kauf, Leasing und ein Rechenbeispiel"
+  updated="2026-12-09"
+  sources={sources}
+  answer={[
+    'Die Pixformance Station gibt es zum Kauf oder im Leasing; der Einstieg im Leasing liegt bei 220 € pro Monat (vorbehaltlich externer Genehmigung). <span class="draft-mark">[Kaufpreis oder Preisspanne, falls veröffentlicht wird]</span>',
+    'Lizenzgebühren für die Online-Plattform fallen nicht an <span class="draft-mark">[Formulierung bestätigen]</span>. Vor der Entscheidung können Sie die Station 60 Tage unverbindlich in Ihrer Einrichtung testen.',
+  ]}
+>
+  <h2>Kauf oder Leasing: Was ist der Unterschied?</h2>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th></th><th>Kauf</th><th>Leasing</th></tr></thead>
+      <tbody>
+        <tr><td>Einstieg</td><td><span class="draft-mark">[Preis]</span></td><td>ab 220 € pro Monat (vorbehaltlich externer Genehmigung)</td></tr>
+        <tr><td>Laufzeit</td><td>–</td><td><span class="draft-mark">[Laufzeiten, z. B. 36/48/60 Monate]</span></td></tr>
+        <tr><td>Online-Plattform und Updates</td><td><span class="draft-mark">[enthalten? wie lange?]</span></td><td><span class="draft-mark">[enthalten?]</span></td></tr>
+        <tr><td>Installation und Schulung</td><td><span class="draft-mark">[enthalten?]</span></td><td><span class="draft-mark">[enthalten?]</span></td></tr>
+        <tr><td>Service und Wartung</td><td><span class="draft-mark">[Leistungen]</span></td><td><span class="draft-mark">[Leistungen]</span></td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>Welche laufenden Kosten kommen dazu?</h2>
+  <ul>
+    <li>Lizenzgebühren: <span class="draft-mark">[keine / Betrag]</span></li>
+    <li>Strom und Internetanschluss am Aufstellort.</li>
+    <li>Fläche: <span class="draft-mark">[Platzbedarf pro Station in m²]</span></li>
+  </ul>
+
+  <h2>Was ist im 60-Tage-Test enthalten?</h2>
+  <ul>
+    <li><span class="draft-mark">[Lieferung, Aufbau, Schulung: was ist enthalten, was kostet der Test?]</span></li>
+    <li><span class="draft-mark">[Was passiert nach 60 Tagen: Rückgabe, Kauf, Leasing?]</span></li>
+  </ul>
+  <p><a href="/testen">60 Tage testen</a></p>
+
+  <h2>Rechenbeispiel für eine Physiopraxis</h2>
+  <p>
+    Annahmen, die Sie an Ihre Praxis anpassen: Praxen verlangen für betreutes Training im Schnitt 54,82 € im Monat
+    (Branchenreport Physiotherapie 2026).
+  </p>
+  <div class="table-wrap">
+    <table>
+      <tbody>
+        <tr><td>Monatliche Kosten der Station (Leasing)</td><td><span class="draft-mark">[Betrag]</span></td></tr>
+        <tr><td>Monatsbeitrag pro Selbstzahler</td><td>54,82 € (Branchendurchschnitt)</td></tr>
+        <tr><td>Selbstzahler, ab denen die Station sich trägt</td><td><span class="draft-mark">[Kosten ÷ Beitrag, nach Freigabe der Kosten]</span></td></tr>
+        <tr><td>Kapazität pro Station und Stunde</td><td>bis zu 4 Trainierende gleichzeitig</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>
+    Für Ihre eigenen Zahlen nutzen Sie den <a href="/calculator">Wirtschaftlichkeitsrechner</a>. Wie Praxen den Bereich
+    aufbauen, steht im Ratgeber <a href="/physiotherapie/selbstzahler/">Selbstzahlerbereich in der Physiotherapie</a>.
+  </p>
+
+  <h2>Rechenbeispiel für ein Fitnessstudio</h2>
+  <p><span class="draft-mark">[Optional: Beispiel mit Zusatzbeitrag für betreutes Training oder Mitgliederbindung, nur mit freigegebenen Zahlen]</span></p>
+
+  <h2>Gibt es Förderung?</h2>
+  <p><span class="draft-mark">[Förderprogramme, z. B. Digitalisierungsförderung der Länder, nur wenn Pixformance sie geprüft hat; sonst Abschnitt streichen]</span></p>
+</GuideLayout>

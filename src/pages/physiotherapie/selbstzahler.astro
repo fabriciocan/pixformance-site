@@ -1,0 +1,104 @@
+---
+import GuideLayout from '@/components/guides/GuideLayout.astro';
+
+const sources = [
+  { label: 'iww Praxisführung professionell 08/2026: Branchenreport Physiotherapie 2026, Selbstzahler treiben das Wachstum', url: 'https://www.iww.de/pp/perspektiven/marktforschung-branchenreport-physiotherapie-2026-selbstzahler-treiben-das-wachstum-f175132' },
+  { label: 'AOK: Was ändert sich 2027 im Heilmittelbereich (1. Dezember 2026)', url: 'https://www.aok.de/gp/news-allgemein/newsdetail/was-aendert-sich-2027-im-heilmittelbereich' },
+  { label: 'DSSV: Eckdaten der deutschen Fitnessbranche 2026', url: 'https://www.dssv.de/wp-content/uploads/2026/03/03_18_pm_eckdaten.pdf' },
+  { label: 'Zentrale Prüfstelle Prävention (ZPP): Zertifizierung von Präventionskursen nach § 20 SGB V', url: 'https://www.zentrale-pruefstelle-praevention.de/' },
+  { label: '§ 4 Nr. 14 UStG (Steuerbefreiung von Heilbehandlungen)', url: 'https://www.gesetze-im-internet.de/ustg_1980/__4.html' },
+];
+
+const stories = [
+  { href: '/erfolgsgeschichten/axel-richter/', name: 'Axel-André Richter', title: 'Der Selbstzahlerbereich als nachhaltiges Standbein' },
+  { href: '/erfolgsgeschichten/heike-schaible/', name: 'Heike Schaible', title: 'Selbstzahlerbereich erfolgreich aufbauen' },
+  { href: '/erfolgsgeschichten/dieter-geier/', name: 'Dieter Geier', title: 'Pionierarbeit im Selbstzahlerbereich' },
+];
+---
+
+<GuideLayout
+  title="Selbstzahler in der Physiotherapie | Pixformance"
+  description="Was Praxen 2026 für betreutes Training verlangen, wie man Selbstzahlerangebote schnürt und was bei der Umsatzsteuer gilt. Mit Erfahrungen aus Praxen."
+  h1="Selbstzahlerbereich in der Physiotherapie aufbauen: Preise, Angebote, Steuern"
+  updated="2026-12-09"
+  reviewer="[Name, Qualifikation; Steuerteil zusätzlich von Steuerberater/in geprüft]"
+  sources={sources}
+  answer={[
+    'Fast alle Praxen verkaufen schon Selbstzahlerleistungen: 86,8 % bieten sie an, im Schnitt 6,5 verschiedene. Eine eigene Trainingsfläche haben aber nur 32,7 %. Für betreutes Training verlangen Praxen im Durchschnitt 54,82 € im Monat (Branchenreport Physiotherapie 2026).',
+    'Ein Selbstzahlerbereich trägt, wenn er ein klares Paket ist (Anschlusstraining nach dem Rezept, Abo oder Kurs) und wenn ein Therapeut mehrere Trainierende zugleich betreuen kann. Training ohne medizinische Indikation ist in der Regel umsatzsteuerpflichtig.',
+  ]}
+>
+  <h2>Warum lohnt sich ein Selbstzahlerangebot gerade jetzt?</h2>
+  <p>
+    Die Einnahmen aus der gesetzlichen Krankenversicherung wachsen langsamer als die Kosten der Praxis. Ab 2027 steigt
+    die Zuzahlung der Patienten je Verordnung von 10 € auf 15 € (AOK, Dezember 2026). Wer nach dem Rezept ein
+    Trainingsangebot hat, hält Patienten in der Praxis, statt sie an ein Studio zu verlieren.
+  </p>
+  <p>
+    Gleichzeitig fehlt Personal. Ein Angebot, das pro Therapeutenstunde nur einen Patienten versorgt, wächst nicht mit.
+    Deshalb entscheidet die Betreuung auf der Fläche über die Wirtschaftlichkeit.
+  </p>
+
+  <h2>Welche Selbstzahlerangebote funktionieren in Physiopraxen?</h2>
+  <ul>
+    <li><strong>Anschlusstraining nach dem Rezept:</strong> Das Programm aus der Therapie läuft als Abo weiter. Der Übergang ist der wichtigste Moment, um Patienten zu halten.</li>
+    <li><strong>Trainingsabo:</strong> betreutes Gerätetraining mit fester Monatsgebühr, oft mit Eingangs- und Verlaufstest.</li>
+    <li><strong>Präventionskurse nach § 20 SGB V:</strong> Kurse, die von der ZPP zertifiziert sind, bezuschussen die Krankenkassen ihren Versicherten. Arbeitgeber können zertifizierte Kurse bis 600 € pro Mitarbeitendem und Jahr lohnsteuerfrei bezahlen (§ 3 Nr. 34 EStG).</li>
+    <li><strong>Zehnerkarten und Pakete:</strong> für Patienten, die sich nicht binden wollen.</li>
+  </ul>
+
+  <h2>Was verlangen Praxen und Studios für betreutes Training?</h2>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Angebot</th><th>Durchschnittlicher Monatsbeitrag</th><th>Quelle</th></tr></thead>
+      <tbody>
+        <tr><td>Betreutes Training in Physiopraxen</td><td>54,82 €</td><td>Branchenreport Physiotherapie 2026</td></tr>
+        <tr><td>Fitnessstudios gesamt</td><td>48,55 €</td><td>DSSV 2026</td></tr>
+        <tr><td>Inhabergeführte Studios</td><td>59,24 €</td><td>DSSV 2026</td></tr>
+        <tr><td>Spezialisierte Studios (z. B. Gesundheit)</td><td>80,02 €</td><td>DSSV 2026</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>
+    Praxen liegen damit auf dem Preisniveau inhabergeführter Studios. Was sie von Studios unterscheidet, ist die
+    therapeutische Kompetenz. Diese muss im Angebot sichtbar sein: Eingangsbefund, Trainingsplan, dokumentierter Verlauf.
+  </p>
+
+  <h2>Was gilt bei der Umsatzsteuer?</h2>
+  <p>
+    Heilbehandlungen sind nach § 4 Nr. 14 UStG umsatzsteuerfrei, wenn sie einem therapeutischen Ziel dienen, also auf
+    einer medizinischen Indikation beruhen. Training ohne Indikation, etwa ein Fitness- oder Präventionsabo, ist in der
+    Regel mit 19 % umsatzsteuerpflichtig. Für kleine Praxen kann die Kleinunternehmerregelung greifen.
+  </p>
+  <p class="note">
+    Diese Übersicht ersetzt keine Steuerberatung. Klären Sie die Einordnung jedes Angebots mit Ihrer Steuerberatung.
+    <span class="draft-mark">[Abschnitt vor Veröffentlichung von Steuerberater/in prüfen lassen]</span>
+  </p>
+
+  <h2>Wie betreut ein Therapeut mehrere Trainierende gleichzeitig?</h2>
+  <p>
+    Die Pixformance Station zeigt jede Übung über einen virtuellen Trainer, erfasst mit einer Kamera 25 Gelenkpunkte und
+    korrigiert die Ausführung in Echtzeit. Bis zu vier Personen trainieren gleichzeitig, jede mit ihrem eigenen Plan
+    aus über 700 Übungen. Die Online-Plattform dokumentiert jede Einheit, sodass der Verlauf für Patient und Praxis
+    sichtbar ist. Der Therapeut beaufsichtigt die Fläche, statt jede Wiederholung selbst anzuleiten.
+  </p>
+  <p>
+    Was das für Ihre Praxis rechnerisch bedeutet, zeigt der <a href="/calculator">Wirtschaftlichkeitsrechner</a>.
+    Die Konditionen stehen auf der Seite <a href="/kosten/">Kosten und Finanzierung</a>.
+  </p>
+
+  <h2>Wie haben andere Praxen ihren Selbstzahlerbereich aufgebaut?</h2>
+  <ul>
+    {stories.map((s) => <li><a href={s.href}>{s.title}</a> ({s.name})</li>)}
+  </ul>
+
+  <h2>Checkliste für den Start</h2>
+  <ol>
+    <li>Zielgruppe festlegen: Patienten nach dem Rezept, Prävention, ältere Menschen, Sportler.</li>
+    <li>Zwei oder drei Pakete mit festem Preis definieren, nicht zehn.</li>
+    <li>Umsatzsteuer je Paket mit der Steuerberatung klären.</li>
+    <li>Fläche und Aufsicht planen; bei KGG die <a href="/physiotherapie/kgg/">Vorgaben für den Trainingsraum</a> beachten.</li>
+    <li>Übergang vom Rezept ins Abo im Team besprechen: Wer spricht Patienten wann an?</li>
+    <li>Verlauf dokumentieren und nach acht Wochen mit dem Patienten besprechen.</li>
+  </ol>
+</GuideLayout>

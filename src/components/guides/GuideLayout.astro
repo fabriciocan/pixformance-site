@@ -1,0 +1,131 @@
+---
+// Layout for buyer guides (SEO/GEO study, Dec 2026): answer box first, then the detail,
+// sources at the end. While a guide waits for approval it stays noindex (default) and
+// shows the approval note; set draft={false} when it goes live.
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import HeaderWithDropdown from '@/components/layout/HeaderWithDropdown.astro';
+import Footer from '@/components/layout/Footer.astro';
+import Button from '@/components/ui/form/Button/Button.astro';
+import PixformanceLogo from '@/components/PixformanceLogo.astro';
+
+interface Source { label: string; url?: string }
+interface Props {
+  title: string;
+  description: string;
+  h1: string;
+  answer: string[];
+  updated: string;
+  reviewer?: string;
+  sources: Source[];
+  draft?: boolean;
+  jsonLd?: Record<string, unknown>[];
+  ctaTitle?: string;
+  ctaText?: string;
+}
+
+const {
+  title, description, h1, answer, updated, reviewer, sources,
+  draft = true, jsonLd = [], ctaTitle = 'Passt die Station zu Ihrer Einrichtung?',
+  ctaText = 'Testen Sie Pixformance 60 Tage in Ihrem Alltag. Wir beraten Sie zu Fläche, Ablauf und Finanzierung.',
+} = Astro.props;
+
+const article = {
+  '@context': 'https://schema.org',
+  '@type': 'Article',
+  headline: h1,
+  description,
+  dateModified: updated,
+  inLanguage: 'de',
+  publisher: { '@type': 'Organization', name: 'Pixformance Sports GmbH', url: 'https://www.pixformance.com' },
+};
+---
+
+<BaseLayout title={title} description={description} noindex={draft} noSitePopup={draft} jsonLd={[article, ...jsonLd]}>
+  <HeaderWithDropdown slot="header" position="sticky">
+    <PixformanceLogo slot="logo" />
+  </HeaderWithDropdown>
+
+  {draft && (
+    <div class="bg-amber-50 border-b border-amber-200 text-amber-900 text-sm">
+      <div class="container py-3">
+        Entwurf zur Freigabe. Diese Seite ist nicht indexiert und nirgends verlinkt. Markierte Stellen
+        <span class="draft-mark">[so]</span> müssen vor der Veröffentlichung ergänzt oder geprüft werden.
+      </div>
+    </div>
+  )}
+
+  <article class="guide">
+    <header class="container max-w-3xl pt-12 md:pt-16">
+      <h1 class="font-display text-3xl md:text-5xl font-bold leading-tight text-[#02308C]">{h1}</h1>
+      <p class="mt-4 text-sm text-foreground-muted">
+        Zuletzt aktualisiert: {new Date(updated + 'T12:00:00').toLocaleDateString('de-DE', { day: 'numeric', month: 'long', year: 'numeric' })}
+        {reviewer && <>. Fachlich geprüft von {reviewer}</>}
+      </p>
+    </header>
+
+    <section class="container max-w-3xl mt-8" aria-label="Kurz beantwortet">
+      <div class="answer">
+        <h2 class="text-base font-bold text-[#02308C] mb-2">Kurz beantwortet</h2>
+        {answer.map((p) => <p set:html={p} />)}
+      </div>
+    </section>
+
+    <div class="container max-w-3xl prose-guide mt-10">
+      <slot />
+    </div>
+
+    <section class="container max-w-3xl mt-14">
+      <div class="cta">
+        <h2 class="font-display text-2xl font-bold text-white">{ctaTitle}</h2>
+        <p class="text-white/85 mt-2">{ctaText}</p>
+        <div class="mt-5 flex flex-wrap gap-3">
+          <Button size="lg" href="/testen">60 Tage testen</Button>
+          <Button size="lg" variant="outline" href="/kontakt" class="bg-white">Beratung anfragen</Button>
+        </div>
+      </div>
+    </section>
+
+    <footer class="container max-w-3xl mt-12 mb-16 text-sm text-foreground-muted">
+      <h2 class="text-base font-bold text-foreground mb-2">Quellen</h2>
+      <ol class="sources">
+        {sources.map((s) => (
+          <li>{s.url ? <a href={s.url} rel="noopener" target="_blank">{s.label}</a> : s.label}</li>
+        ))}
+      </ol>
+      <p class="mt-4">
+        Herausgeber: Pixformance Sports GmbH. Angaben zu Pixformance stammen aus dem
+        <a href="/fakten">Faktenblatt</a>.
+      </p>
+    </footer>
+  </article>
+
+  <Footer slot="footer" />
+</BaseLayout>
+
+<style>
+  .answer {
+    border-left: 4px solid #6BDBD1;
+    background: #f3f6fb;
+    padding: 1.25rem 1.5rem;
+    border-radius: 0 12px 12px 0;
+  }
+  .answer :global(p) { font-size: 1.125rem; line-height: 1.65; color: #1f2937; }
+  .answer :global(p + p) { margin-top: .75rem; }
+  .prose-guide :global(h2) { font-family: var(--font-display, inherit); font-size: 1.6rem; font-weight: 700; color: #02308C; margin: 2.75rem 0 .9rem; line-height: 1.25; }
+  .prose-guide :global(h3) { font-size: 1.15rem; font-weight: 700; margin: 1.75rem 0 .5rem; }
+  .prose-guide :global(p) { font-size: 1.0625rem; line-height: 1.75; color: #374151; margin: .8rem 0; }
+  .prose-guide :global(ul), .prose-guide :global(ol) { margin: .8rem 0 .8rem 1.25rem; color: #374151; line-height: 1.7; }
+  .prose-guide :global(ul) { list-style: disc; }
+  .prose-guide :global(ol) { list-style: decimal; }
+  .prose-guide :global(li) { margin: .3rem 0; }
+  .prose-guide :global(a), .sources a, footer p a { color: #02308C; text-decoration: underline; text-underline-offset: 2px; }
+  .prose-guide :global(table) { width: 100%; border-collapse: collapse; margin: 1rem 0; font-size: .975rem; }
+  .prose-guide :global(th), .prose-guide :global(td) { border-bottom: 1px solid #e5e7eb; padding: .6rem .5rem; text-align: left; vertical-align: top; }
+  .prose-guide :global(th) { color: #02308C; font-weight: 700; }
+  .prose-guide :global(.note) { background: #fff7ed; border: 1px solid #fed7aa; border-radius: 10px; padding: .9rem 1.1rem; }
+  .prose-guide :global(.draft-mark), .draft-mark { background: #fde68a; padding: 0 .25rem; border-radius: 3px; }
+  .sources { list-style: decimal; margin-left: 1.25rem; line-height: 1.7; }
+  .cta { background: #02308C; border-radius: 16px; padding: 2rem; }
+  .prose-guide { overflow-wrap: anywhere; }
+  .prose-guide :global(.table-wrap) { overflow-x: auto; }
+</style>
