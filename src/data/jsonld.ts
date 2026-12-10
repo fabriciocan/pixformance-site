@@ -168,3 +168,83 @@ export function orgSchema(locale: OrgLocale): Record<string, unknown> {
     ...ORG_LOCALES[locale],
   };
 }
+
+// Product JSON-LD for the Pixformance Station (SEO/GEO study, Dec 2026).
+// Describes what the product is, without medical or regulatory claims and without
+// a price (no public list price). Never turn this into MedicalDevice.
+const PRODUCT_LOCALES = {
+  de: {
+    description:
+      'Die Pixformance Station ist ein digitales Bewegungstherapiesystem: Eine 2D Full-HD Kamera erfasst 25 Gelenkpunkte in Echtzeit, ein virtueller Trainer zeigt die Übungen auf dem Display und gibt Korrekturfeedback. Bis zu 4 Nutzende gleichzeitig, 700+ funktionelle Übungen, vernetzt mit Online-Plattform und App. Für Physiotherapiepraxen, Rehakliniken, Fitnessstudios und Unternehmen.',
+    category: 'Digitales Bewegungstherapiesystem',
+  },
+  en: {
+    description:
+      'The Pixformance Station is a digital movement therapy system: a 2D Full-HD camera tracks 25 joint points in real time, a virtual trainer demonstrates the exercises on screen and gives corrective feedback. Up to 4 users at once, 700+ functional exercises, connected to an online platform and app. For physiotherapy practices, rehab clinics, fitness studios and companies.',
+    category: 'Digital movement therapy system',
+  },
+} as const;
+
+export function productSchema(locale: keyof typeof PRODUCT_LOCALES): Record<string, unknown> {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'Product',
+    name: 'Pixformance Station',
+    brand: { '@type': 'Brand', name: 'Pixformance' },
+    manufacturer: {
+      '@type': 'Organization',
+      name: 'Pixformance Sports GmbH',
+      url: 'https://www.pixformance.com',
+    },
+    image: 'https://www.pixformance.com/images/Pixformance-Station-Konzept-voll-vernetzt-Digitales-Trainingsgeraet-Funktionelles-Training-eGym.jpg',
+    url: locale === 'de' ? 'https://www.pixformance.com/konzept/' : 'https://www.pixformance.com/en/',
+    ...PRODUCT_LOCALES[locale],
+  };
+}
+
+// BreadcrumbList built from the URL, for every indexable page below the home page.
+// Pages that bring their own BreadcrumbList (jobs, blog) keep theirs.
+const LOCALE_HOME: Record<string, string> = { en: 'Home', fr: 'Accueil', nl: 'Home', it: 'Home', jp: 'ホーム' };
+const SEGMENT_NAMES: Record<string, string> = {
+  erfolgsgeschichten: 'Erfolgsgeschichten',
+  'success-stories': 'Success Stories',
+  'storie-di-successo': 'Storie di successo',
+};
+
+function pageName(title: string, slug: string): string {
+  const first = title.split(/\s[—–|]\s|\s-\s/)[0].trim();
+  if (first && first.toLowerCase() !== 'pixformance') return first;
+  return slug.replace(/-/g, ' ').replace(/^\w/, (c) => c.toUpperCase());
+}
+
+export function breadcrumbSchema(
+  pathname: string,
+  title: string,
+  pageJsonLd?: Record<string, unknown> | Record<string, unknown>[],
+): Record<string, unknown> | null {
+  const own = ([] as Record<string, unknown>[]).concat(pageJsonLd ?? []);
+  if (JSON.stringify(own).includes('"BreadcrumbList"')) return null;
+  const base = 'https://www.pixformance.com';
+  const segs = pathname.split('/').filter(Boolean);
+  const items: { name: string; url: string }[] = [{ name: 'Pixformance', url: `${base}/` }];
+  let i = 0;
+  if (segs[0] && LOCALE_HOME[segs[0]]) {
+    items[0] = { name: `Pixformance ${LOCALE_HOME[segs[0]]}`, url: `${base}/${segs[0]}/` };
+    i = 1;
+  }
+  if (segs.length <= i) return null;
+  let path = i ? `/${segs[0]}` : '';
+  for (; i < segs.length; i++) {
+    path += `/${segs[i]}`;
+    const last = i === segs.length - 1;
+    items.push({
+      name: last ? pageName(title, segs[i]) : SEGMENT_NAMES[segs[i]] ?? pageName('', segs[i]),
+      url: `${base}${path}/`,
+    });
+  }
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: items.map((it, n) => ({ '@type': 'ListItem', position: n + 1, name: it.name, item: it.url })),
+  };
+}

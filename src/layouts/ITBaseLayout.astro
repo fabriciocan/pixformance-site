@@ -1,5 +1,5 @@
 ---
-import { orgSchema } from '@/data/jsonld';
+import { breadcrumbSchema, orgSchema } from '@/data/jsonld';
 import '@/styles/global.css';
 import ChatWidget from '@/components/ChatWidget.astro';
 import CookieBanner from '@/components/CookieBanner.astro';
@@ -94,6 +94,10 @@ const websiteSchema = {
 
     <!-- Sitewide JSON-LD: WebSite -->
     <script type="application/ld+json" set:html={JSON.stringify(websiteSchema)} />
+
+    {!noindex && breadcrumbSchema(Astro.url.pathname, title, jsonLd) && (
+      <script type="application/ld+json" set:html={JSON.stringify(breadcrumbSchema(Astro.url.pathname, title, jsonLd))} />
+    )}
 
     <!-- Per-page JSON-LD -->
     {jsonLd && (

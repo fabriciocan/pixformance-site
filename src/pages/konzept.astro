@@ -1,4 +1,5 @@
 ---
+import { productSchema } from '@/data/jsonld';
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import HeaderWithDropdown from '@/components/layout/HeaderWithDropdown.astro';
 import Footer from '@/components/layout/Footer.astro';
@@ -112,8 +113,8 @@ const keyFeatures = [
 ---
 
 <BaseLayout
-  title="Das Pixformance 360° Konzept — Station, Online-Plattform & Web App | Digitales Bewegungstherapiesystem"
-  description="Das Pixformance 360° Konzept: Pixformance Station (2D Full-HD Kamera, 25 Gelenkpunkte Echtzeit-Analyse), Online-Plattform (700+ funktionelle Übungen, Patientenverwaltung) und Web App (Telerehabilitation). Klinisch validiert in Charité Berlin und Oxford Brookes University."
+  title="360° Konzept: Station, Plattform & App | Pixformance"
+  description="Station mit 25-Gelenkpunkt-Analyse, Online-Plattform mit 700+ Übungen und Patientenverwaltung, Web App für das Heimtraining: das Pixformance 360° Konzept."
   jsonLd={[
     {
       "@context": "https://schema.org",
@@ -134,7 +135,8 @@ const keyFeatures = [
         "@type": "Offer",
         "availability": "https://schema.org/InStock"
       }
-    }
+    },
+    productSchema('de')
   ]}
 >
   <Fragment slot="head">

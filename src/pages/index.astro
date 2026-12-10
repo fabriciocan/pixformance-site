@@ -1,4 +1,5 @@
 ---
+import { productSchema } from '@/data/jsonld';
 import { DISPLAY } from '@/data/stats';
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import HeaderWithDropdown from '@/components/layout/HeaderWithDropdown.astro';
@@ -136,8 +137,8 @@ const partners = [
 ---
 
 <BaseLayout
-  title="Pixformance — Digitales Bewegungstherapiesystem für Physiotherapie, Rehakliniken & Fitness"
-  description="Pixformance ist das vollvernetzte digitale Bewegungstherapiesystem für Physiotherapiepraxen, Rehakliniken und Fitnessstudios: 2D Full-HD Kamera analysiert 25 Gelenkpunkte in Echtzeit. Weltweit mit 6.000+ Installationen im Einsatz."
+  title="Digitales Bewegungstherapiesystem | Pixformance"
+  description="Die Pixformance Station erfasst 25 Gelenkpunkte in Echtzeit und leitet bis zu 4 Personen gleichzeitig an. Für Physiotherapie, Reha, Fitness und BGM."
   image="https://www.pixformance.com/images/Pixformance-Station-Konzept-voll-vernetzt-Digitales-Trainingsgeraet-Funktionelles-Training-eGym.jpg"
   jsonLd={[
     {
@@ -156,7 +157,8 @@ const partners = [
       "applicationCategory": "HealthApplication",
       "operatingSystem": "Web, iOS, Android",
       "offers": {"@type": "Offer", "availability": "https://schema.org/InStock"}
-    }
+    },
+    productSchema('de')
   ]}
 >
   <Fragment slot="head">

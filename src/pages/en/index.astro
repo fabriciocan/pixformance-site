@@ -1,4 +1,5 @@
 ---
+import { productSchema } from '@/data/jsonld';
 import { DISPLAY } from '@/data/stats';
 import ENBaseLayout from '@/layouts/ENBaseLayout.astro';
 import ENHeader from '@/components/layout/ENHeader.astro';
@@ -152,8 +153,8 @@ const pressLogos = [
 ---
 
 <ENBaseLayout
-  title="Pixformance — Digital Movement Therapy System for Physical Therapy, Rehab Clinics & Fitness"
-  description="Pixformance is the fully connected digital movement therapy system: 2D Full-HD camera analyses 25 joint points in real time. 6,000+ installations in physiotherapy practices, rehab clinics and fitness studios worldwide. 2.5M+ exercisers/year."
+  title="Digital Movement Therapy System | Pixformance"
+  description="The Pixformance Station tracks 25 joint points in real time and coaches up to 4 users at once. For physiotherapy, rehab clinics, fitness and companies."
   hreflangDe="https://www.pixformance.com/"
   jsonLd={[
     {
@@ -172,7 +173,8 @@ const pressLogos = [
       "applicationCategory": "HealthApplication",
       "operatingSystem": "Web, iOS, Android",
       "offers": {"@type": "Offer", "availability": "https://schema.org/InStock"}
-    }
+    },
+    productSchema('en')
   ]}
 >
   <Fragment slot="head">
