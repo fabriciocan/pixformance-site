@@ -9,7 +9,7 @@ const products = [
     id: 'poster',
     name: 'Poster',
     badge: '5 Motive',
-    startingPrice: 'ab 16,84€',
+    startingPrice: 'ab 27,00€',
     priceNote: 'pro Stück',
     description: 'DIN A4 bis DIN A0 hoch, 170 g/m² Bilderdruck matt, 4/4-farbig Euroskala. Personalisierbar mit Ihrem Logo, Ihrer Adresse und Öffnungszeiten.',
     images: [
@@ -26,7 +26,7 @@ const products = [
     id: 'flyer',
     name: 'Flyer',
     badge: '2 Motive',
-    startingPrice: 'ab 29,81€',
+    startingPrice: 'ab 39,00€',
     priceNote: 'pro 25 Stück',
     description: 'Falzflyer A4 auf DIN Lang, 135g glänzend, Wickelfalz. Personalisierbar mit Ihrem Logo, Ihrer Adresse und Öffnungszeiten.',
     images: [
@@ -40,9 +40,9 @@ const products = [
     id: 'rollup',
     name: 'Roll-Up',
     badge: '3 Motive',
-    startingPrice: 'ab 63,06€',
+    startingPrice: '65,00€',
     priceNote: 'pro Stück',
-    description: '85 × 210 cm, Solvent Smooth Roll-Up, 195g 4/4-farbig Euroskala. Personalisierbar mit Ihrem Logo, Ihrer Adresse und Öffnungszeiten.',
+    description: 'Roll-up Basic, 85 × 200 cm, 4/4-farbig Euroskala. Personalisierbar mit Ihrem Logo, Ihrer Adresse und Öffnungszeiten.',
     images: [
       { src: '/images/brandstore/rollup/Roll-up_M1_v3.webp', label: 'Motiv 1' },
       { src: '/images/brandstore/rollup/Roll-up_M2_v3.webp', label: 'Motiv 2' },
@@ -55,7 +55,7 @@ const products = [
     id: 'gutschein',
     name: 'Gutschein',
     badge: '3 Motive',
-    startingPrice: 'ab 21,15€',
+    startingPrice: 'ab 33,00€',
     priceNote: 'pro 25 Stück',
     description: 'DIN A7, 300 g/m² Bilderdruck matt, 4/4-farbig Euroskala. Personalisierbar mit Ihrem Logo, Ihrer Adresse und Öffnungszeiten.',
     images: [
@@ -70,9 +70,9 @@ const products = [
     id: 'bonuskarte',
     name: 'Bonuskarte',
     badge: '1 Motiv',
-    startingPrice: 'ab 13,68€',
+    startingPrice: 'ab 49,00€',
     priceNote: 'pro 100 Stück',
-    description: 'DIN A7, 300 g/m² Bilderdruck matt, 4/4-farbig Euroskala. Personalisierbar mit Ihrem Logo, Ihrer Adresse und Öffnungszeiten.',
+    description: '85 × 55 mm, 350 g/m² matt, einseitig vollflächiger UV-Lack. Personalisierbar mit Ihrem Logo, Ihrer Adresse und Öffnungszeiten.',
     images: [
       { src: '/images/brandstore/bonuskarte/Bonuscard.webp', label: 'Motiv 1' },
     ],
@@ -85,30 +85,30 @@ const pricingData = {
   flyer: {
     headers: ['Staffel', 'Preis'],
     rows: [
-      ['25', '29,81€'], ['50', '33,80€'], ['100', '44,42€'], ['250', '60,66€'],
-      ['500', '66,73€'], ['1000', '67,61€'], ['2500', '123,34€'], ['5000', '182,14€'],
+      ['25', '39,00€'], ['50', '45,00€'], ['100', '59,00€'], ['250', '75,00€'],
+      ['500', '89,00€'], ['1000', '95,00€'], ['2500', '169,00€'], ['5000', '269,00€'],
     ],
   },
   poster: {
     headers: ['Format', 'Stückpreis'],
-    rows: [['A4', '16,84€'], ['A3', '16,87€'], ['A2', '17,42€'], ['A1', '21,15€'], ['A0', '25,68€']],
+    rows: [['A4', '27,00€'], ['A3', '29,00€'], ['A2', '31,00€'], ['A1', '33,00€'], ['A0', '35,00€']],
   },
   rollup: {
     headers: ['Format', 'Stückpreis'],
-    rows: [['85 × 210 cm', '63,06€']],
+    rows: [['Roll-up Basic, 85 × 200 cm', '65,00€']],
   },
   gutschein: {
     headers: ['Staffel', 'Preis'],
     rows: [
-      ['25', '21,15€'], ['50', '21,65€'], ['100', '23,09€'], ['250', '27,39€'],
-      ['500', '27,69€'], ['1000', '63,65€'], ['2500', '79,81€'], ['5000', '112,80€'],
+      ['25', '33,00€'], ['50', '35,00€'], ['100', '39,00€'], ['250', '45,00€'],
+      ['500', '49,00€'], ['1000', '89,00€'], ['2500', '119,00€'], ['5000', '159,00€'],
     ],
   },
   bonuskarte: {
     headers: ['Staffel', 'Preis'],
     rows: [
-      ['100', '13,68€'], ['250', '18,23€'], ['500', '23,00€'],
-      ['1000', '25,54€'], ['2500', '33,25€'], ['5000', '42,98€'],
+      ['100', '49,00€'], ['250', '59,00€'], ['500', '65,00€'],
+      ['1000', '69,00€'], ['2500', '79,00€'], ['5000', '95,00€'],
     ],
   },
 };
@@ -294,7 +294,7 @@ const pricingTabs = [
       <div class="max-w-4xl mx-auto">
         <div class="text-center mb-10">
           <h2 class="text-3xl md:text-3xl font-black text-white mb-2">Preisübersicht</h2>
-          <p class="text-white/70">Alle Preise verstehen sich zzgl. MwSt. *Personalisierung: 20€ pro Bestellung</p>
+          <p class="text-white/70">Alle Preise netto, zzgl. MwSt. Standardversand innerhalb Deutschlands inklusive.</p>
         </div>
 
         <!-- Tab nav -->
@@ -337,6 +337,19 @@ const pricingTabs = [
             </div>
           );
         })}
+
+        <div class="mt-8 bg-white/10 rounded-2xl p-6 text-white">
+          <h3 class="text-lg font-black mb-4">Personalisierung (optional)</h3>
+          <table class="w-full text-sm">
+            <tbody>
+              <tr class="border-b border-white/10"><td class="py-2 pr-4">Standard-Personalisierung</td><td class="py-2 text-right font-bold whitespace-nowrap">29,00€</td></tr>
+              <tr class="border-b border-white/10"><td class="py-2 pr-4">Weiteres Motiv auf derselben Vorlage</td><td class="py-2 text-right font-bold whitespace-nowrap">15,00€</td></tr>
+              <tr><td class="py-2 pr-4">Neue Gestaltung oder größere Änderungen</td><td class="py-2 text-right font-bold whitespace-nowrap">Nach Aufwand</td></tr>
+            </tbody>
+          </table>
+          <p class="text-white/70 text-sm mt-4">Standard: vorhandene Vorlage anpassen (Text, Kontaktdaten oder Logo), inkl. eines Korrekturabzugs.</p>
+          <p class="text-white/70 text-sm mt-1">Preise für den Druck gelten ab druckfertigen Daten. Personalisierung wird separat berechnet.</p>
+        </div>
       </div>
     </div>
   </section>
